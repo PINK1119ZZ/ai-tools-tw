@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-16T02:00:00.000000Z",
+  "lastUpdated": "2026-12-17T02:00:00.000000Z",
   "status": "active",
   "agentLog": [
+    {
+      "date": "2026-12-17",
+      "action": "publish_article",
+      "title": "AI 瀏覽器自動化工具推薦 2026：Bardeen vs Magical vs Tango — 台灣上班族、業務與行政人員無程式碼自動化完整比較",
+      "file": "blog/ai-browser-automation-tools-bardeen-vs-magical-vs-tango-2026.html",
+      "wordCount": 2800,
+      "topicSource": "自選新主題 — 台灣上班族重複工作痛點明確（業務 CRM 填寫/行政多系統填表/電商跨平台更新），三大工具（Bardeen AI 工作流生成+500+ 整合/Magical 文字展開+CRM Autofill/Tango 操作錄製轉 SOP）切入點清晰，繁中深度評測空白，與 n8n/Make/Zapier 系列互補（瀏覽器層 vs API 層）",
+      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "gumroad"],
+      "internalLinks": ["n8n-vs-make-vs-zapier-2026.html", "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html", "ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html", "ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html", "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"],
+      "notes": "三大 AI 瀏覽器自動化工具深度評測：Bardeen（Magic Box 自然語言生成 Playbook/AI Scraper 動態頁面抓取/500+ 整合 Notion Airtable HubSpot Salesforce Slack Gmail Google Sheets Linear Jira/Autobook 排程執行/Split Screen 雙視窗/Table 資料庫/Free 2 Autobook/Professional US$10 月/Business US$20 用戶月/綜合評分 90）、Magical（Text Expansion 縮寫即時展開/Autofill 從頁面抓取動態變數填入 CRM ATS/AI Writer 任意輸入框呼叫 AI/Template Variables {{first_name}} {{company}}/Team Templates 共享話術庫/Analytics 使用分析/Free 無限展開 100 AI 生成月/Pro US$7.5 月/Teams US$12 用戶月/綜合評分 86）、Tango（自動截圖標注每次點擊輸入/AI 步驟說明/Workflow 互動式教學嵌入 Notion Confluence SharePoint/Blur 敏感資料自動模糊/PDF HTML 連結匯出/Analytics 查看次數卡關步驟/Free 25 個月/Pro US$16 月/Teams US$20 用戶月/綜合評分 83）。5 個漸層 CTA：Hahow（AI 工作流程自動化課程）/DataCamp（數據分析課程）/n8n 內部連結/DigitalOcean（$200 免費額度）/Cloudways（雲端主機）/結論全景方案（Hahow+DataCamp+DigitalOcean+Cloudways+Gumroad Claude Code Pack）。12 項功能對比表（核心定位/無程式碼/自動執行工作流/網頁資料抓取/文字展開/CRM 自動填寫/SOP 文件生成/第三方整合數量/團隊共享/免費方案限制/付費起價/上手難度/編輯評分）。台灣七大情境選型（業務 Sales→Magical+Bardeen/HR 行政→Tango+Magical/電商賣家→Bardeen/客服→Magical/內容行銷 SEO→Bardeen/軟體開發技術文件→Tango+Bardeen/自由工作者 SOHO→三工具 Free 方案）。三大整合方案與 ROI：Bardeen+HubSpot+Slack 業務自動化全閉環（US$30 月 ROI 1836% 月省 NT$18,000）、Magical+Intercom+Notion 客服知識庫快速回覆（US$76 月 5 人客服月省 200+ 小時年省訓練 NT$120,000）、Tango+Confluence+Bardeen 技術團隊知識庫+自動化雙引擎（US$220 月 8 工程師+3 PM 新人 Onboarding 3 週→1 週）。四大挑戰（網站更新後 Automation 失效/Autofill 填錯欄位/截圖含敏感資料/團隊不願改變習慣）。90 天導入計畫（第一月選工具解決最痛一個問題/第二月擴大應用建立個人自動化系統/第三月團隊推廣計算 ROI）。FAQ 5 題（瀏覽器自動化 vs n8n Make Zapier 差異/Bardeen 抓取網頁合法性/Magical vs TextExpander vs Espanso/Tango 用在台灣本土 ERP MES/個人自由工作者三工具 Free 方案同時使用）。結論：Bardeen 90 分複雜工作流首選 Professional US$10 月/Magical 86 分文字展開 CRM 填寫最強 Free-US$12 月/Tango 83 分 SOP 文件化神器 Teams US$20 用戶月。行動建議：今天安裝 Magical Free 建立 3 個話術模板→這週錄製一個 Tango SOP→下週試用 Bardeen Community 模板→30 天後計算 ROI 決定升級。"
+    },
     {
       "date": "2026-12-16",
       "action": "publish_article",
