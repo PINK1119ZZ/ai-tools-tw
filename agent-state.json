@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-19T02:00:00.000000Z",
+  "lastUpdated": "2026-12-21T02:00:00.000000Z",
   "status": "active",
   "agentLog": [
+    {
+      "date": "2026-12-21",
+      "action": "publish_article",
+      "title": "AI 語音轉文字工具推薦 2026：Whisper vs Rev vs Otter.ai — 台灣會議記錄、訪談逐字稿與 Podcast 字幕完整比較",
+      "file": "blog/ai-speech-to-text-tools-whisper-vs-rev-vs-otter-2026.html",
+      "wordCount": 2800,
+      "topicSource": "自選新主題 — 台灣工作者每週花 4-6 小時在會議記錄與逐字稿製作，外包打字員 NT$10-20/分鐘，三大工具（Whisper 開源免費自架/Rev AI+人工校對 99%/Otter.ai 即時轉錄協作）切入點清晰，繁中深度評測空白，與已發影片字幕、會議記錄、語音訓練系列互補",
+      "affiliates": ["digitalocean", "hahow", "datacamp", "nordvpn", "capcut", "systeme.io", "gumroad"],
+      "internalLinks": ["ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html", "ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html", "n8n-vs-make-vs-zapier-2026.html", "ai-podcast-tools-descript-vs-adobe-podcast-vs-podcastle-2026.html", "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"],
+      "notes": "三大 AI 語音轉文字工具深度評測：Whisper（MIT 開源免費商用/99 種語言繁中 85-95%/5 種模型 Tiny-Large/時間戳記 0.01 秒/API US$0.006 分鐘或自架免費/批量 Python 腳本/翻譯功能/技術團隊首選/綜合評分 88）、Rev（AI US$0.25 分鐘+人工 US$1.50 分鐘雙模式/人工 99% 準確率/31 語言/說話者識別 2-10 人/SRT VTT DOCX 匯出/24-48 小時交付/法律醫療學術首選/綜合評分 92）、Otter.ai（即時轉錄/OtterPilot 自動加入 Zoom Meet Teams/AI 會議摘要待辦事項/多人協作留言標記/說話者識別 10 人/全文搜尋/Free 月 300 分鐘/Pro US$16.99 月 1,200 分鐘/Business US$30 用戶月 6,000 分鐘/遠端團隊首選/綜合評分 86）。6 個漸層 CTA：DigitalOcean（$200 免費額度自架 Whisper GPU Droplet）/Hahow（AI 自動化課程）/DataCamp（數據分析課程）/NordVPN（敏感音訊上傳安全）/CapCut（字幕影片剪輯）/結論全景方案（DigitalOcean+Hahow+DataCamp+CapCut+Systeme.io+Gumroad）。16 項功能對比表（核心定位/繁中準確率/英文準確率/支援語言/即時轉錄/人工校對/會議摘要/團隊協作/時間戳記/說話者識別/Zoom Meet 整合/批量處理/API 整合/資料隱私/免費方案/編輯評分）。台灣七大情境選型決策表（遠端團隊 Otter Business/Podcast 創作 Whisper API+n8n/法律逐字稿 Rev 人工/學術訪談 Whisper+人工校對/企業影片 Whisper 自架/自由記者 Otter Pro/新創預算有限 Otter Free+Whisper API）。三大整合方案與 ROI：Whisper API+n8n+Google Drive Podcast 字幕全自動化（台北科技 Podcast David 月省 NT$4,360 成本降低 91% 3 個月訂閱成長 2,500 廣告收益增加 NT$8,000-12,000）、Otter.ai Business+Notion+Slack 遠端團隊會議知識庫（新竹軟體新創 DevFlow 10 人月省 NT$24,150 成本降低 84% Onboarding 2 週→1 週）、Rev AI+Whisper+人工校對學術研究混合模式（台大社會學 20 場訪談 2,000 分鐘總成本 NT$31,622 相較全外包省 NT$8,378-61,378）。四大挑戰（AI 準確率不足專業術語口音噪音/多語言混雜中英夾雜台語國語/資料隱私敏感音訊不能上雲/成本控制用量超出預算）。90 天導入計畫（Week 1-2 盤點需求/Week 3-4 免費試用 A/B 測試/Week 5-6 訂閱設定術語清單/Week 7-8 SOP 培訓/Week 9-10 全面推廣/Week 11-12 ROI 分析）。FAQ 5 題（中英混雜會議選哪個/Whisper 自架 vs API 成本對比表/Otter 繁中 75-82% 還值得用嗎/敏感音訊資料隱私三層方案/個人 Podcaster NT$500 以內最佳方案）。延伸閱讀五篇：Descript vs Happy Scribe vs Kapwing 影片字幕/tl;dv vs Avoma vs Grain 會議記錄/n8n vs Make vs Zapier 自動化/Descript vs Adobe Podcast vs Podcastle/Flowise vs AnythingLLM vs Dify 私有 AI。結論：Rev 92 分法律醫療學術專業逐字稿首選 99% 準確率/Whisper 88 分開源免費技術團隊 Podcast 創作者首選 API NT$0.19 分鐘/Otter.ai 86 分遠端團隊會議記錄首選即時轉錄+協作+摘要。"
+    },
     {
       "date": "2026-12-19",
       "action": "publish_article",
