@@ -1,7 +1,30 @@
 {
-  "lastUpdated": "2026-12-21T02:00:00.000000Z",
+  "lastUpdated": "2026-12-22T02:00:00.000000Z",
   "status": "active",
   "agentLog": [
+    {
+      "date": "2026-12-22",
+      "action": "publish_article",
+      "title": "AI 學術研究工具推薦 2026：Consensus vs Elicit vs Scite — 台灣研究生、教授與企業 R&D 文獻搜尋、論文整理與證據追溯完整比較",
+      "file": "blog/ai-research-tools-consensus-vs-elicit-vs-scite-2026.html",
+      "wordCount": 2950,
+      "topicSource": "自選新主題 — 台灣研究生/教授/企業 R&D 文獻搜尋與論文整理痛點明確（碩博士論文文獻回顧 100+ 篇/系統性回顧篩選 3,000+ 篇手動建表格/技術調研 1-2 週），三大工具（Consensus AI 共識分析即問即答/Elicit 系統性回顧專家自動抽取表格/Scite Smart Citations 引用脈絡追蹤支持反駁分類）切入點清晰，繁中深度評測空白，與已發筆記整理、知識管理、自動化系列互補",
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "systeme.io",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "ai-note-taking-tools-reflect-vs-capacities-vs-cleft-2026.html",
+        "notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html",
+        "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html",
+        "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html",
+        "n8n-vs-make-vs-zapier-2026.html"
+      ],
+      "notes": "三大 AI 學術研究工具深度評測：Consensus（200M+ 論文/AI 共識分析業界獨家/即問即答模式/Deep Review 月 15 次自動產生 Literature Review/Study Snapshots 單篇摘要/Citation Graph 視覺化/API & MCP Pro 月 500 次/繁中查詢自動翻譯/Free 月 10 次 Pro 訊息+3 次 Deep Review/Pro US$12 月約 NT$372 無限訊息+15 次 Deep Review/Deep US$45 月約 NT$1,395 月 200 次 Deep Review/碩博士生快速了解領域首選/綜合評分 87）、Elicit（138M+ 論文+545K 臨床試驗/系統性回顧專家/PRISMA 篩選流程 Title Abstract Full-Text/AI 自動抽取 20 欄位表格研究設計樣本數干預結果 p 值/Research Agent 無限/Research Reports 自動綜述/Routines 排程搜尋新論文/Chat with Papers 全文對話/Zotero 整合直接匯入/Basic Free 有限 Agent & Reports/Pro US$49 月約 NT$1,519 系統性回顧 5,000 篇+20 欄位+API/學術版 Pro US$39 月約 NT$1,209 需 edu 信箱/Scale US$229 月 5 倍用量+協作/教授 Meta 分析首選/綜合評分 90）、Scite（1.6B+ Smart Citations 業界獨家/支持 Supporting 反駁 Contrasting 提及 Mentioning 三分類/Citation Context 完整段落脈絡/Assistant AI 問答每個回答附引用句子/Smart Citation Reports 單篇論文完整引用報告/Citation Alerts 自動通知/Custom Dashboards 追蹤主題作者/Patent Clinical Trial Grant 資料 Pro 限定/API & MCP Basic 月 250 次 Pro 月 2,500 次/Free 基本查詢/Basic US$12 月約 NT$372 完整 Assistant+Search+Reports+Alerts/Pro US$40 月約 NT$1,240 API+2,500 MCP+10K Collections+Patent/論文作者追蹤影響力首選/綜合評分 88）。18 項功能對比表（核心定位/論文資料庫規模/AI 共識分析/Smart Citations/系統性回顧工作流程/自動資料抽取表格/Deep Review/Citation Context/Chat with Papers/Zotero 整合/Citation Alerts/Patent Clinical Trial/API MCP/繁中查詢/免費限制/付費起價/學術版優惠/編輯評分）。台灣七大情境選型決策表（碩博士生快速了解領域 Consensus Pro NT$372/教授系統性回顧 Meta Elicit Pro 學術版 NT$1,209/論文作者追蹤引用 Scite Basic NT$372/醫學研究者實證查證 Elicit+Scite NT$1,581/企業 R&D 技術調研 Consensus+Scite NT$1,612/大學生期末報告 Free 組合 NT$0/科普寫作者 Consensus Pro NT$372）。三大整合實戰方案（Consensus Pro+Notion+n8n 碩士生文獻回顧自動化 台大社會所小華 4 月→1.5 月節省 62.5% 月成本 NT$372 ROI 14,236%/Elicit Pro 學術版+Zotero+Google Sheets 教授系統性回顧閉環 成大醫學院 3 月→3-4 週節省 75% 月成本 NT$1,209 ROI 13,133%/Scite Pro+Notion+Citation Alerts 論文作者影響力追蹤 清大資工所助理教授每週 12-16 小時→1 小時節省 93% 月成本 NT$1,240 產學合作 NT$500,000+ ROI 2,737%-3,771%）。四大挑戰與解方（AI 摘要幻覺風險永遠查證原文優先 Scite 有引用句子交叉驗證建立個人 SOP/繁中查詢不如英文精確用英文關鍵字搭配台灣學術資源華藝線上圖書館 Google Scholar 建立混合工作流程/訂閱成本高善用免費方案 Free 組合申請學術版優惠團隊共用階段性訂閱向學校圖書館申請採購/工具整合複雜先精通一個再擴展利用官方教學參加線上工作坊 Notion 模板庫 n8n 社群模板）。90 天導入計畫（第一月 Week 1-2 盤點現狀痛點統計時間列出需求/Week 3-4 免費試用 A/B 測試選定主力備用/第二月 Week 5-6 訂閱方案初步設定建立術語清單 Citation Alerts 匯入 Zotero/Week 7-8 建立 SOP 小規模實測記錄耗時調整至順暢/第三月 Week 9-10 全面導入團隊培訓 Notion 共享文獻庫 n8n 自動化/Week 11-12 收集數據 ROI 分析評估續訂升級更換建立長期監控儀表板）。FAQ 5 題（Consensus vs Elicit vs Scite 碩士生第一次寫論文建議 Consensus Pro 上手最快價格最親民 Deep Review 月 15 次不適合系統性回顧改用 Elicit 進階組合 Consensus Pro+Elicit Basic Free+Google Scholar 月成本 NT$372 涵蓋 90% 需求/繁中支援三工具都可繁中提問自動翻譯但摘要為英文建議英文關鍵字查詢搭配 DeepL 翻譯 Elicit Chat with Papers 可繁中詢問英文查詢結果更精確多 20-30%/與 Web of Science Scopus 差異 WoS Scopus 是論文資料庫 Consensus Elicit Scite 是 AI 研究助手功能互補最佳實踐 WoS 找權威論文→匯入 Elicit Consensus AI 分析→Scite 追蹤引用脈絡/Elicit Pro 太貴替代方案 4 種策略申請學術版優惠 Pro US$39 月 edu 信箱階段性訂閱關鍵 2-3 月 Pro 其他月 Free 年成本 US$196 省 67%團隊共用注意使用條款向學校圖書館申請採購台大清大成大已採購 Enterprise 全校師生免費低預算替代 Consensus Pro+Elicit Basic Free+Google Scholar NT$372 月涵蓋 70-80%/與 ChatGPT Perplexity 差異 ChatGPT Perplexity 通用 AI Consensus Elicit Scite 學術專用準確度功能深度差異顯著專用學術資料庫 138M-200M+ 論文每個論點附原文引用句子 AI 幻覺風險較低約 5% vs 10-20%系統性回顧批量篩選抽取表格 Smart Citations 引用分類實測案例間歇性斷食是否減重 ChatGPT 引用網頁文章 Consensus 分析 50 篇 RCT 共識支持平均減重 4.3kg Elicit 自動生成表格 50 篇研究設計樣本數干預減重幅度 p 值最佳組合 ChatGPT Perplexity 快速背景知識→Consensus Elicit Scite 查證學術證據→寫論文引用後者來源）。延伸閱讀五篇 AI 筆記整理 Reflect Capacities Cleft/Notion AI Obsidian Logseq 知識庫/私有 AI 知識庫 Flowise AnythingLLM Dify/AI 任務管理 Todoist TickTick Motion/n8n Make Zapier 自動化。結論 AI 學術研究工具已成熟可提升效率 60-80% 選擇適合工具不是要不要用而是如何最大化 ROI。編輯推薦完整方案依預算需求（大學生期末報告 NT$0 月 Consensus Free+Elicit Basic+Google Scholar/碩士生論文文獻回顧 NT$372 月 Consensus Pro AI 共識+Deep Review ROI 10,000%+/博士生教授系統性回顧 NT$1,209-1,519 月 Elicit Pro 學術版 PRISMA+自動抽取表格節省 75% ROI 10,000%+/論文作者影響力追蹤 NT$372-1,240 月 Scite Basic 或 Pro Smart Citations+Citation Alerts ROI 2,500%+/企業 R&D 技術調研 NT$1,612 月 Consensus Pro+Scite Pro 快速共識+專利資料 ROI 1,000%+）。立即行動 4 步驟 30 天導入（今天 30 分鐘免費方案測試 Consensus Elicit Scite 輸入研究問題對比結果/這週 2 小時選定主力工具訂閱付費方案建議先月付建立術語清單/下週 1 天真實研究專案測試完整流程搜尋篩選整理引用撰寫個人 SOP/30 天後收集數據計算 ROI 決定續訂升級更換建立長期監控儀表板）。不要再把時間浪費在手動搜尋整理文獻選擇適合 AI 學術研究工具今天開始自動化研究工作流程把省下時間用在真正重要的思考與寫作。"
+    },
     {
       "date": "2026-12-21",
       "action": "publish_article",
@@ -9,8 +32,22 @@
       "file": "blog/ai-speech-to-text-tools-whisper-vs-rev-vs-otter-2026.html",
       "wordCount": 2800,
       "topicSource": "自選新主題 — 台灣工作者每週花 4-6 小時在會議記錄與逐字稿製作，外包打字員 NT$10-20/分鐘，三大工具（Whisper 開源免費自架/Rev AI+人工校對 99%/Otter.ai 即時轉錄協作）切入點清晰，繁中深度評測空白，與已發影片字幕、會議記錄、語音訓練系列互補",
-      "affiliates": ["digitalocean", "hahow", "datacamp", "nordvpn", "capcut", "systeme.io", "gumroad"],
-      "internalLinks": ["ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html", "ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html", "n8n-vs-make-vs-zapier-2026.html", "ai-podcast-tools-descript-vs-adobe-podcast-vs-podcastle-2026.html", "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"],
+      "affiliates": [
+        "digitalocean",
+        "hahow",
+        "datacamp",
+        "nordvpn",
+        "capcut",
+        "systeme.io",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html",
+        "ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html",
+        "n8n-vs-make-vs-zapier-2026.html",
+        "ai-podcast-tools-descript-vs-adobe-podcast-vs-podcastle-2026.html",
+        "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"
+      ],
       "notes": "三大 AI 語音轉文字工具深度評測：Whisper（MIT 開源免費商用/99 種語言繁中 85-95%/5 種模型 Tiny-Large/時間戳記 0.01 秒/API US$0.006 分鐘或自架免費/批量 Python 腳本/翻譯功能/技術團隊首選/綜合評分 88）、Rev（AI US$0.25 分鐘+人工 US$1.50 分鐘雙模式/人工 99% 準確率/31 語言/說話者識別 2-10 人/SRT VTT DOCX 匯出/24-48 小時交付/法律醫療學術首選/綜合評分 92）、Otter.ai（即時轉錄/OtterPilot 自動加入 Zoom Meet Teams/AI 會議摘要待辦事項/多人協作留言標記/說話者識別 10 人/全文搜尋/Free 月 300 分鐘/Pro US$16.99 月 1,200 分鐘/Business US$30 用戶月 6,000 分鐘/遠端團隊首選/綜合評分 86）。6 個漸層 CTA：DigitalOcean（$200 免費額度自架 Whisper GPU Droplet）/Hahow（AI 自動化課程）/DataCamp（數據分析課程）/NordVPN（敏感音訊上傳安全）/CapCut（字幕影片剪輯）/結論全景方案（DigitalOcean+Hahow+DataCamp+CapCut+Systeme.io+Gumroad）。16 項功能對比表（核心定位/繁中準確率/英文準確率/支援語言/即時轉錄/人工校對/會議摘要/團隊協作/時間戳記/說話者識別/Zoom Meet 整合/批量處理/API 整合/資料隱私/免費方案/編輯評分）。台灣七大情境選型決策表（遠端團隊 Otter Business/Podcast 創作 Whisper API+n8n/法律逐字稿 Rev 人工/學術訪談 Whisper+人工校對/企業影片 Whisper 自架/自由記者 Otter Pro/新創預算有限 Otter Free+Whisper API）。三大整合方案與 ROI：Whisper API+n8n+Google Drive Podcast 字幕全自動化（台北科技 Podcast David 月省 NT$4,360 成本降低 91% 3 個月訂閱成長 2,500 廣告收益增加 NT$8,000-12,000）、Otter.ai Business+Notion+Slack 遠端團隊會議知識庫（新竹軟體新創 DevFlow 10 人月省 NT$24,150 成本降低 84% Onboarding 2 週→1 週）、Rev AI+Whisper+人工校對學術研究混合模式（台大社會學 20 場訪談 2,000 分鐘總成本 NT$31,622 相較全外包省 NT$8,378-61,378）。四大挑戰（AI 準確率不足專業術語口音噪音/多語言混雜中英夾雜台語國語/資料隱私敏感音訊不能上雲/成本控制用量超出預算）。90 天導入計畫（Week 1-2 盤點需求/Week 3-4 免費試用 A/B 測試/Week 5-6 訂閱設定術語清單/Week 7-8 SOP 培訓/Week 9-10 全面推廣/Week 11-12 ROI 分析）。FAQ 5 題（中英混雜會議選哪個/Whisper 自架 vs API 成本對比表/Otter 繁中 75-82% 還值得用嗎/敏感音訊資料隱私三層方案/個人 Podcaster NT$500 以內最佳方案）。延伸閱讀五篇：Descript vs Happy Scribe vs Kapwing 影片字幕/tl;dv vs Avoma vs Grain 會議記錄/n8n vs Make vs Zapier 自動化/Descript vs Adobe Podcast vs Podcastle/Flowise vs AnythingLLM vs Dify 私有 AI。結論：Rev 92 分法律醫療學術專業逐字稿首選 99% 準確率/Whisper 88 分開源免費技術團隊 Podcast 創作者首選 API NT$0.19 分鐘/Otter.ai 86 分遠端團隊會議記錄首選即時轉錄+協作+摘要。"
     },
     {
@@ -20,8 +57,23 @@
       "file": "blog/ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html",
       "wordCount": 2900,
       "topicSource": "自選新主題 — 台灣影片字幕與翻譯痛點明確（YouTuber 手動打字幕 2-3 小時/跨國企業培訓 4 語字幕外包 NT$12,000-24,000/線上教育 WCAG 無障礙需求），三大工具（Descript 專業剪輯+逐字稿編輯一體化 Overdub AI 語音克隆/Happy Scribe 92 語言 AI 翻譯專家人工校對 99%/Kapwing 線上協作 10,000+ 範本動態字幕樣式）切入點清晰，繁中深度評測空白，與已發影片剪輯、影片翻譯配音、影片行銷系列互補",
-      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "systeme.io", "nordvpn", "capcut", "gumroad"],
-      "internalLinks": ["ai-video-editing-tools-capcut-vs-runway-vs-premiere-ai-2026.html", "ai-video-translation-dubbing-tools-heygen-vs-rask-vs-captions-2026.html", "ai-video-marketing-tools-vidyard-vs-loom-vs-wistia-2026.html", "ai-screen-recording-tools-loom-vs-screenpal-vs-tango-2026.html", "n8n-vs-make-vs-zapier-2026.html"],
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "cloudways",
+        "systeme.io",
+        "nordvpn",
+        "capcut",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "ai-video-editing-tools-capcut-vs-runway-vs-premiere-ai-2026.html",
+        "ai-video-translation-dubbing-tools-heygen-vs-rask-vs-captions-2026.html",
+        "ai-video-marketing-tools-vidyard-vs-loom-vs-wistia-2026.html",
+        "ai-screen-recording-tools-loom-vs-screenpal-vs-tango-2026.html",
+        "n8n-vs-make-vs-zapier-2026.html"
+      ],
       "notes": "三大 AI 影片字幕與翻譯工具深度評測：Descript（文字編輯式剪輯刪除文字即刪除影片片段/Overdub AI 語音克隆訓練 10 分鐘打字即說話/Studio Sound 一鍵降噪手機錄音秒變專業品質/Filler Word Removal 自動去贅詞/23 語言轉錄含繁中英日韓/即時協作/跨平台發布 YouTube TikTok LinkedIn/Free 1 小時月轉錄+1 小時匯出浮水印/Hobbyist US$12 月 10 小時+10 小時無浮水印 1080p/Creator US$24 月 30 小時+4K+Overdub+AI Eye Contact/Business US$40 用戶月無限轉錄匯出/綜合評分 91）、Happy Scribe（92 語言覆蓋全球 95% 人口含繁簡中粵語台語客家話/AI 轉錄 85-95% US$0.20 分鐘+人工轉錄 99% US$1.70 分鐘/即時字幕 Zoom Meet Teams/批量 100 檔案/API 整合/GDPR SOC 2/Free Trial 15 分鐘/Pay As You Go 隨用隨付/Basic US$12.50 月 120 分鐘 AI 轉錄+60 分鐘翻譯/Premium US$22 月 400 分鐘 AI+200 分鐘翻譯+10 分鐘人工/Business US$79 月起客製/綜合評分 88）、Kapwing（瀏覽器直接執行 Chrome Safari Edge/70+ 語言準確率 85-92%/動態字幕樣式字詞跳動雙色 Emoji 自動插入背景色塊/即時協作留言變更歷史/10,000+ 範本 YouTube Intro IG Reels TikTok/Smart Cut 自動刪除沉默/9:16+1:1+16:9 比例最佳化/Free 10 分鐘片+浮水印+720p+7 天儲存/Pro US$16 月無限長度無浮水印 4K/Business US$67 月 3 席位團隊協作品牌套件/綜合評分 85）。6 個漸層 CTA：Hahow（影片製作 AI 自動化課程）/DataCamp（數據分析課程）/DigitalOcean（US$200 免費額度 Whisper API+FFmpeg 自動化）/Systeme.io（行銷漏斗整合影片內容）/CapCut（免費影片剪輯 AI 字幕）/NordVPN（大型檔案上傳遠端協作安全）/結論全景方案（Hahow+DataCamp+DigitalOcean+Cloudways+Systeme.io+CapCut+NordVPN+Gumroad）。16 項功能對比表（核心定位/AI 轉錄準確率/支援語言數量/AI 翻譯功能/人工校對服務/影片剪輯功能/Overdub AI 語音克隆/動態字幕樣式/即時字幕直播/團隊協作/API 整合/批量處理/免費方案限制/付費起價/企業方案/上手難度/編輯評分）。台灣七大情境選型決策表（個人 YouTuber 週 2-3 支影片→Descript Creator US$24 月/Podcast 創作者純音訊→Descript Hobbyist US$12 月/社群媒體團隊每天 3-5 支短影片→Kapwing Business US$67 月 3 席位/跨國企業培訓需 5+ 語言字幕→Happy Scribe Business US$150 月客製/線上教育平台 WCAG 無障礙需求→Happy Scribe Premium+人工校對/自由影片剪輯師接案代工→Descript Business US$40 用戶月無限轉錄匯出/新創預算有限每月 20 分鐘影片→Kapwing Free+Happy Scribe PAYG US$4-10 月）。三大整合方案與實際 ROI 案例：Descript Creator+YouTube Studio+Notion 個人創作者全自動流程（台北科技 YouTuber Eric 8.5 萬訂閱/單支影片製作時間 6.5-8.5 小時→2-3 小時/每週節省 9-11 小時/3 個月後觀看時長成長 42% 訂閱成長 1.8 萬/成本 US$24 月約 NT$745/時間價值每週節省 10 小時×4 週×NT$500 時薪=NT$20,000 月/ROI 2,583%+Shorts 新增 5,000 訂閱月廣告收益增加 NT$8,000-15,000）、Happy Scribe Business+Google Drive+Slack 跨國企業培訓閉環（新竹跨國製造業 TechBridge 1,200 人台灣越南印尼/單支 20 分鐘影片五語字幕製作 7-10 天→4-6 小時/成本 NT$16,000-24,000 支→NT$1,860 支/每季 20 支影片省 NT$282,800-443,200 年省 NT$1,131,200-1,772,800/成本 US$150 月×12=NT$55,800+開發費 NT$30,000=NT$85,800/ROI 首年 1,218% 第二年 1,927%）、Kapwing Pro+Canva+Buffer 社群媒體團隊爆發式產能（台中電商 FashionNow Instagram 12 萬 TikTok 8.5 萬每天 3-5 支短影片/單支 30 秒短影片製作 45-60 分鐘→12-18 分鐘/3 個剪輯師每天產出 3-5 支→8-12 支產能提升 160-240%/3 個月後 IG Reels 平均觀看 8,500→23,000 增加 170% TikTok 追蹤成長 3.2 萬/成本 US$67 月+US$10 月 Canva+US$12 月 Buffer=US$89 月約 NT$2,759/時間價值每天節省 2-2.5 小時×20 工作天×NT$500 時薪=NT$20,000-25,000 月/ROI 715%+營收增長 NT$120,000-180,000 月）。四大挑戰與解決方案：AI 轉錄準確率不足專業術語口音背景噪音（Descript Studio Sound 降噪/建立自訂詞彙庫/AI+人工校對混合模式/調整語速與咬字）、多語言翻譯詞不達意文化差異語境無法準確轉換（提供上下文背景資訊/使用翻譯記憶庫 TM/母語者快速審閱/避免過度本地化口語）、團隊協作混亂版本管理審核流程卡關（選擇原生支援協作工具/建立清晰審核工作流程/使用版本歷史回溯功能/設定權限層級）、成本控制困難用量超出預算或額度不足（先用 PAYG 測試實際用量/設定用量提醒配額/建立專案資料庫避免重複轉錄/混合使用免費付費工具）。90 天影片字幕自動化導入計畫：第一個月 Week 1-4 評估需求與工具選型（Week 1-2 盤點現狀痛點統計影片產量計算人工成本列出核心需求/Week 3-4 免費試用 A/B 測試評估標準選定主力+備用工具）、第二個月 Week 5-8 小規模部署與流程建立（Week 5-6 訂閱方案初步設定建立專業術語清單設定品牌字幕樣式儲存預設範本/Week 7-8 建立 SOP 文件團隊內部培訓處理 2-3 實際專案驗證可行性）、第三個月 Week 9-12 全面推廣與持續優化（Week 9-10 全團隊導入設定協作權限建立專案資料庫每週團隊會議回顧/Week 11-12 收集 3 個月數據計算 ROI 決策下一步建立長期監控儀表板）。FAQ 5 題（個人 YouTuber 每週 1 支影片需要付費字幕工具嗎用 YouTube 自動字幕不行嗎含觀看完成率 20-40% SEO 幫助無障礙體驗/Happy Scribe vs Google Translate 有什麼差別含對比表語境理解口語化處理時間軸同步專業術語庫批量處理成本/Descript Overdub AI 語音克隆會不會被濫用例如偽造聲音詐騙含本人授權驗證專案隔離浮水印技術使用限制啟用 2FA/台語客家話原住民語支援嗎準確率如何含對比表 Happy Scribe 支援台語 60-75% 客家話 50-65% 原住民語無 建議方案/企業有資安要求影片與逐字稿不能上傳雲端有本地部署 On-Premise 方案嗎含對比表 Happy Scribe Enterprise 年約 US$50,000+或 OpenAI Whisper 本地部署技術需求硬體需求準確率成本試算建議決策）。延伸閱讀五篇：CapCut vs Runway vs Premiere AI 影片剪輯/HeyGen vs Rask vs Captions 影片翻譯配音/Vidyard vs Loom vs Wistia 影片行銷/Loom vs ScreenPal vs Tango 螢幕錄影/n8n vs Make vs Zapier 自動化工作流。結論：Descript Creator US$24 月 91 分專業創作者首選逐字稿編輯+剪輯+Overdub 一體化 ROI 2,583%/Happy Scribe Business US$79 月起 88 分跨國企業多語翻譯首選 92 語言 99% 人工校對 ROI 1,218%/Kapwing Business US$67 月 3 席位 85 分社群團隊協作首選範本庫+動態字幕+協作 ROI 715%。編輯推薦完整方案依預算與需求（個人創作者預算 NT$0-500 月 Descript Free+Kapwing Free/專業創作者標準 NT$500-1,500 月 Descript Creator ROI 500-2,500%/社群團隊協作 NT$2,000-5,000 月 Kapwing Business+Buffer Pro ROI 300-700%/跨國企業完整 NT$5,000+ 月 Happy Scribe Business+Google Workspace+Slack+自動化腳本 ROI 首年 500-1,200% 第二年 1,000-2,000%）。立即行動建議 4 步驟今天 30 分鐘確認需求註冊試用→這週 2 小時測試準確率選定主力工具→下週 1 天訂閱方案建立術語清單範本→30 天後計算實際 ROI 決定升級或擴大。"
     },
     {
@@ -31,8 +83,20 @@
       "file": "blog/ai-browser-automation-tools-bardeen-vs-magical-vs-tango-2026.html",
       "wordCount": 2800,
       "topicSource": "自選新主題 — 台灣上班族重複工作痛點明確（業務 CRM 填寫/行政多系統填表/電商跨平台更新），三大工具（Bardeen AI 工作流生成+500+ 整合/Magical 文字展開+CRM Autofill/Tango 操作錄製轉 SOP）切入點清晰，繁中深度評測空白，與 n8n/Make/Zapier 系列互補（瀏覽器層 vs API 層）",
-      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "gumroad"],
-      "internalLinks": ["n8n-vs-make-vs-zapier-2026.html", "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html", "ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html", "ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html", "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"],
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "cloudways",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "n8n-vs-make-vs-zapier-2026.html",
+        "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html",
+        "ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html",
+        "ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html",
+        "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"
+      ],
       "notes": "三大 AI 瀏覽器自動化工具深度評測：Bardeen（Magic Box 自然語言生成 Playbook/AI Scraper 動態頁面抓取/500+ 整合 Notion Airtable HubSpot Salesforce Slack Gmail Google Sheets Linear Jira/Autobook 排程執行/Split Screen 雙視窗/Table 資料庫/Free 2 Autobook/Professional US$10 月/Business US$20 用戶月/綜合評分 90）、Magical（Text Expansion 縮寫即時展開/Autofill 從頁面抓取動態變數填入 CRM ATS/AI Writer 任意輸入框呼叫 AI/Template Variables {{first_name}} {{company}}/Team Templates 共享話術庫/Analytics 使用分析/Free 無限展開 100 AI 生成月/Pro US$7.5 月/Teams US$12 用戶月/綜合評分 86）、Tango（自動截圖標注每次點擊輸入/AI 步驟說明/Workflow 互動式教學嵌入 Notion Confluence SharePoint/Blur 敏感資料自動模糊/PDF HTML 連結匯出/Analytics 查看次數卡關步驟/Free 25 個月/Pro US$16 月/Teams US$20 用戶月/綜合評分 83）。5 個漸層 CTA：Hahow（AI 工作流程自動化課程）/DataCamp（數據分析課程）/n8n 內部連結/DigitalOcean（$200 免費額度）/Cloudways（雲端主機）/結論全景方案（Hahow+DataCamp+DigitalOcean+Cloudways+Gumroad Claude Code Pack）。12 項功能對比表（核心定位/無程式碼/自動執行工作流/網頁資料抓取/文字展開/CRM 自動填寫/SOP 文件生成/第三方整合數量/團隊共享/免費方案限制/付費起價/上手難度/編輯評分）。台灣七大情境選型（業務 Sales→Magical+Bardeen/HR 行政→Tango+Magical/電商賣家→Bardeen/客服→Magical/內容行銷 SEO→Bardeen/軟體開發技術文件→Tango+Bardeen/自由工作者 SOHO→三工具 Free 方案）。三大整合方案與 ROI：Bardeen+HubSpot+Slack 業務自動化全閉環（US$30 月 ROI 1836% 月省 NT$18,000）、Magical+Intercom+Notion 客服知識庫快速回覆（US$76 月 5 人客服月省 200+ 小時年省訓練 NT$120,000）、Tango+Confluence+Bardeen 技術團隊知識庫+自動化雙引擎（US$220 月 8 工程師+3 PM 新人 Onboarding 3 週→1 週）。四大挑戰（網站更新後 Automation 失效/Autofill 填錯欄位/截圖含敏感資料/團隊不願改變習慣）。90 天導入計畫（第一月選工具解決最痛一個問題/第二月擴大應用建立個人自動化系統/第三月團隊推廣計算 ROI）。FAQ 5 題（瀏覽器自動化 vs n8n Make Zapier 差異/Bardeen 抓取網頁合法性/Magical vs TextExpander vs Espanso/Tango 用在台灣本土 ERP MES/個人自由工作者三工具 Free 方案同時使用）。結論：Bardeen 90 分複雜工作流首選 Professional US$10 月/Magical 86 分文字展開 CRM 填寫最強 Free-US$12 月/Tango 83 分 SOP 文件化神器 Teams US$20 用戶月。行動建議：今天安裝 Magical Free 建立 3 個話術模板→這週錄製一個 Tango SOP→下週試用 Bardeen Community 模板→30 天後計算 ROI 決定升級。"
     },
     {
@@ -66,228 +130,6 @@
       "file": "blog/ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html",
       "wordCount": 2850,
       "topicSource": "自選新主題",
-      "affiliates": ["hahow","datacamp","digitalocean","cloudways","ultahost","systeme.io","nordvpn","capcut","gumroad"],
-      "internalLinks": ["ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html","ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html","ai-accounting-tools-xero-vs-quickbooks-online-vs-freshbooks-2026.html","ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html","n8n-vs-make-vs-zapier-2026.html"],
-      "notes": "略（已詳細記錄在前次）"
-    },
-    {
-      "date": "2026-12-11",
-      "action": "publish_article",
-      "title": "AI 文件自動化與流程挖掘工具推薦 2026：Docugami vs Process AI vs Raven Tools — 台灣企業文件處理與流程智能化完整比較",
-      "file": "blog/ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html",
-      "wordCount": 2900,
-      "topicSource": "自選新主題",
-      "affiliates": ["hahow","datacamp","systeme.io","nordvpn","digitalocean","cloudways","ultahost","capcut","gumroad"],
-      "internalLinks": ["ai-recruitment-tools-hirevue-vs-pymetrics-vs-paradox-ai-2026.html","ai-form-tools-typeform-ai-vs-tally-vs-google-forms-ai-2026.html","n8n-vs-make-vs-zapier-2026.html","ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html","private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"],
-      "notes": "略"
-    },
-    {
-      "date": "2026-12-05",
-      "action": "publish_article",
-      "title": "AI 程式碼文件生成工具推薦 2026：Mintlify vs Swimm vs Docusaurus AI — 台灣開發團隊技術文件與 API 文件完整比較",
-      "file": "blog/ai-code-documentation-tools-mintlify-vs-swimm-vs-docusaurus-ai-2026.html",
-      "wordCount": 2800,
-      "topicSource": "自選新主題",
-      "affiliates": ["hahow","datacamp","digitalocean","cloudways","systeme.io","nordvpn","gumroad"],
-      "internalLinks": ["ai-coding-tools-comparison-2026-final.html","n8n-vs-make-vs-zapier-2026.html","notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html","ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"],
-      "notes": "略"
-    },
-    {
-      "date": "2026-12-03",
-      "action": "publish_article",
-      "title": "AI 筆記整理工具推薦 2026：Reflect vs Capacities vs Cleft — 台灣學生、研究員與知識工作者雙向連結筆記與 AI 自動化完整比較",
-      "file": "blog/ai-note-taking-tools-reflect-vs-capacities-vs-cleft-2026.html",
-      "wordCount": 2900,
-      "topicSource": "自選新主題",
-      "affiliates": ["hahow","datacamp","digitalocean","cloudways","systeme.io","nordvpn","ultahost","capcut","gumroad"],
-      "internalLinks": ["notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html","ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html","n8n-vs-make-vs-zapier-2026.html","ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html"],
-      "notes": "略"
-    }
-  ],
-  "publishedArticles": [
-    "blog/ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html",
-    "blog/ai-browser-automation-tools-bardeen-vs-magical-vs-tango-2026.html",
-    "blog/ai-password-manager-tools-1password-vs-bitwarden-vs-dashlane-2026.html",
-    "blog/ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html",
-    "blog/ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html",
-    "blog/ai-code-documentation-tools-mintlify-vs-swimm-vs-docusaurus-ai-2026.html",
-    "blog/ai-note-taking-tools-reflect-vs-capacities-vs-cleft-2026.html",
-    "blog/ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html",
-    "blog/ai-accessibility-tools-accessibe-vs-userway-vs-evinced-2026.html",
-    "blog/ai-ocr-document-tools-google-document-ai-vs-adobe-acrobat-ai-vs-abbyy-finereader-2026.html",
-    "blog/ai-speech-training-tools-yoodli-vs-poised-vs-orai-2026.html",
-    "blog/ai-video-translation-dubbing-tools-heygen-vs-rask-vs-captions-2026.html",
-    "blog/web-hosting-cloudways-vs-ultahost-vs-digitalocean-2026.html",
-    "blog/ai-newsletter-tools-beehiiv-vs-substack-vs-ghost-2026.html",
-    "blog/private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html",
-    "blog/ai-scheduling-tools-calendly-vs-cal-com-vs-tidycal-2026.html",
-    "blog/ai-einvoice-payment-tools-ecpay-vs-tappay-vs-newebpay-2026.html",
-    "blog/ai-customer-data-platform-tools-segment-vs-rudderstack-vs-hightouch-2026.html",
-    "blog/ai-screen-recording-tools-loom-vs-screenpal-vs-tango-2026.html",
-    "blog/ai-accounting-tools-xero-vs-quickbooks-online-vs-freshbooks-2026.html",
-    "blog/ai-survey-tools-typeform-ai-vs-surveymonkey-vs-google-forms-ai-2026.html",
-    "blog/ai-presentation-design-tools-pitch-vs-beautiful-ai-vs-visme-2026.html",
-    "blog/ai-sales-intelligence-tools-apollo-io-vs-seamless-ai-vs-clay-2026.html",
-    "blog/ai-voice-agent-tools-bland-ai-vs-vapi-vs-retell-ai-2026.html",
-    "blog/ai-photo-editing-tools-luminar-neo-vs-lightroom-ai-vs-canva-photo-2026.html",
-    "blog/ai-website-builder-tools-framer-ai-vs-webflow-vs-wix-ai-2026.html",
-    "blog/ai-short-video-tools-opus-clip-vs-pictory-vs-munch-2026.html",
-    "blog/ai-brand-identity-tools-looka-vs-brandmark-vs-tailor-brands-2026.html",
-    "blog/ai-influencer-marketing-tools-modash-vs-influencity-vs-upfluence-2026.html",
-    "blog/ai-ad-creative-tools-adcreative-ai-vs-pencil-vs-smartly-io-2026.html",
-    "blog/ai-subscription-management-tools-recharge-vs-bold-vs-skio-2026.html",
-    "blog/ai-loyalty-program-tools-smile-io-vs-loyaltylion-vs-yotpo-loyalty-2026.html",
-    "blog/ai-review-management-tools-yotpo-vs-okendo-vs-stamped-2026.html",
-    "blog/ai-cx-nps-tools-medallia-vs-qualtrics-xm-vs-delighted-2026.html",
-    "blog/ai-pricing-strategy-tools-prisync-vs-wiser-vs-blackcurve-2026.html",
-    "blog/ai-inventory-management-tools-cin7-vs-skubana-vs-linnworks-2026.html",
-    "blog/ai-ecommerce-logistics-tools-shipbob-vs-shipstation-vs-flexport-ai-2026.html",
-    "blog/ai-retail-media-advertising-tools-criteo-vs-citrusad-vs-sponsored-products-2026.html",
-    "blog/ai-ecommerce-personalization-tools-dynamic-yield-vs-nosto-vs-bloomreach-2026.html",
-    "blog/ai-social-management-tools-sprinklr-ai-vs-khoros-vs-salesforce-social-studio-2026.html",
-    "blog/ai-customer-success-tools-gainsight-ai-vs-totango-vs-churnzero-2026.html",
-    "blog/ai-marketing-automation-tools-hubspot-vs-marketo-vs-activecampaign-2026.html",
-    "blog/ai-esignature-tools-docusign-ai-vs-adobe-acrobat-sign-vs-pandadoc-2026.html",
-    "blog/ai-collaboration-tools-microsoft-teams-ai-vs-slack-ai-vs-google-chat-2026.html",
-    "blog/ai-lms-tools-docebo-ai-vs-talentlms-vs-cornerstone-2026.html",
-    "blog/ai-performance-management-tools-lattice-vs-culture-amp-vs-15five-2026.html",
-    "blog/ai-recruitment-tools-hirevue-vs-pymetrics-vs-paradox-ai-2026.html",
-    "blog/ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html",
-    "blog/ai-knowledge-management-tools-notion-ai-vs-roam-research-vs-mem-ai-2026.html",
-    "blog/ai-chatbot-tools-intercom-ai-vs-drift-vs-crisp-2026.html",
-    "blog/ai-form-tools-typeform-ai-vs-tally-vs-google-forms-ai-2026.html",
-    "blog/ai-whiteboard-tools-miro-ai-vs-mural-vs-figjam-ai-2026.html",
-    "blog/ai-presentation-tools-prezi-ai-vs-pitch-vs-slides-ai-2026.html",
-    "blog/ai-screen-recording-tools-loom-vs-screencast-matic-vs-camtasia-ai-2026.html",
-    "blog/ai-subtitle-tools-veed-vs-kapwing-vs-captions-ai-2026.html",
-    "blog/ai-3d-design-tools-blender-ai-vs-cinema4d-vs-spline-2026.html",
-    "blog/ai-graphic-design-tools-illustrator-ai-vs-coreldraw-vs-affinity-designer-2026.html",
-    "blog/ai-video-editing-pro-tools-premiere-vs-davinci-vs-finalcut-2026.html",
-    "blog/ai-pr-media-monitoring-tools-meltwater-vs-cision-vs-prowly-2026.html",
-    "blog/ai-social-media-monitoring-tools-brandwatch-vs-mention-vs-talkwalker-2026.html",
-    "blog/ai-social-media-scheduling-tools-buffer-vs-hootsuite-vs-sprout-social-2026.html",
-    "blog/ai-podcast-tools-descript-vs-adobe-podcast-vs-podcastle-2026.html",
-    "blog/ai-video-marketing-tools-vidyard-vs-loom-vs-wistia-2026.html",
-    "blog/ai-health-management-tools-noom-ai-vs-whoop-vs-oura-ai-2026.html",
-    "blog/ai-email-marketing-tools-mailchimp-vs-activecampaign-vs-convertkit-2026.html",
-    "blog/ai-personal-finance-tools-moneylion-vs-albert-vs-cleo-ai-2026.html",
-    "blog/ai-coding-learning-tools-github-copilot-vs-cursor-vs-replit-ai-2026.html",
-    "blog/ai-writing-assistant-notion-ai-vs-google-docs-ai-vs-microsoft-365-copilot-2026.html",
-    "blog/ai-presentation-tools-gamma-vs-canva-ai-vs-beautiful-ai-vs-tome-2026.html",
-    "blog/ai-live-streaming-tools-streamyard-vs-restream-vs-obs-ai-2026.html",
-    "blog/ai-content-marketing-tools-jasper-vs-copyai-vs-writesonic-2026.html",
-    "blog/ai-tts-tools-elevenlabs-vs-azure-neural-tts-vs-google-text-to-speech-2026.html",
-    "blog/ai-speech-recognition-tools-google-speech-vs-aws-transcribe-vs-azure-speech-2026.html",
-    "blog/ai-vision-tools-google-vision-vs-aws-rekognition-vs-azure-computer-vision-2026.html",
-    "blog/ai-chatbot-platform-chatbase-vs-tidio-vs-manychat-2026.html",
-    "blog/ai-avatar-tools-heygen-vs-synthesia-vs-did-2026.html",
-    "blog/ai-ad-tools-google-pmax-vs-meta-advantage-plus-vs-tiktok-smart-2026.html",
-    "blog/ai-security-tools-crowdstrike-vs-sentinelone-vs-microsoft-defender-2026.html",
-    "blog/ai-data-analytics-tools-tableau-vs-powerbi-vs-looker-studio-2026.html",
-    "blog/ai-ecommerce-tools-shopify-ai-vs-woocommerce-vs-squarespace-2026.html",
-    "blog/ai-legal-tools-harvey-ai-vs-clio-vs-contractpodai-2026.html",
-    "blog/ai-hr-tools-bamboohr-vs-workday-vs-rippling-2026.html",
-    "blog/ai-accounting-tools-freshbooks-vs-quickbooks-self-employed-vs-zoho-books-2026.html",
-    "blog/ai-data-analytics-tools-tableau-vs-powerbi-vs-looker-2026.html",
-    "blog/ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html",
-    "blog/ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html",
-    "blog/ai-finance-tools-quickbooks-vs-wave-vs-xero-2026.html",
-    "blog/ai-social-media-tools-buffer-vs-hootsuite-vs-later-2026.html",
-    "blog/ai-code-review-tools-github-copilot-vs-coderabbit-vs-qodo-2026.html",
-    "blog/ai-language-learning-tools-duolingo-max-vs-chatgpt-vs-babbel-2026.html",
-    "blog/ai-design-tools-canva-ai-vs-adobe-firefly-vs-figma-ai-2026.html",
-    "blog/ai-english-writing-tools-grammarly-vs-quillbot-vs-chatgpt-2026.html",
-    "blog/midjourney-v7-review-taiwan-designer-guide-2026.html",
-    "blog/ai-email-tools-superhuman-vs-shortwave-vs-gmail-ai-2026.html",
-    "blog/ai-resume-tools-resume-io-vs-kickresume-vs-chatgpt-2026.html",
-    "blog/ai-translation-tools-deepl-vs-google-vs-chatgpt-2026.html",
-    "blog/ai-seo-tools-surfer-vs-jasper-vs-chatgpt-2026.html",
-    "blog/ai-copywriting-tools-chatgpt-vs-jasper-vs-copyai-2026.html",
-    "blog/ai-music-generator-suno-vs-udio-vs-soundraw-2026.html",
-    "blog/ai-customer-service-tools-intercom-vs-zendesk-vs-freshdesk-ai-2026.html",
-    "blog/ai-video-editing-tools-capcut-vs-runway-vs-premiere-ai-2026.html",
-    "blog/notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html",
-    "blog/ai-marketing-tools-2026.html",
-    "blog/chatgpt-plus-worth-it-2026.html",
-    "blog/ai-productivity-tools-2026.html",
-    "blog/free-ai-tools-taiwan-2026.html",
-    "blog/ai-meeting-recorder-otter-vs-fireflies-vs-fathom-2026.html",
-    "blog/ai-image-generator-midjourney-vs-dalle3-vs-stable-diffusion-2026.html",
-    "blog/chatgpt-vs-claude-vs-gemini-2026-complete-comparison.html",
-    "blog/ai-video-generator-sora-vs-runway-vs-kling-2026.html",
-    "blog/perplexity-vs-chatgpt-search-vs-google-ai-overview-2026.html",
-    "blog/gamma-vs-canva-ai-vs-beautiful-ai-presentation-2026.html",
-    "blog/notion-ai-vs-chatgpt-vs-copilot-knowledge-management-2026.html",
-    "blog/ai-writing-tools-comparison-2026.html",
-    "blog/ai-agents-2026.html",
-    "blog/ai-coding-tools.html",
-    "blog/cursor-3-review-2026.html",
-    "blog/cursor-agents-cloud-vm-review-2026.html",
-    "blog/github-copilot-agent-mode-review-2026.html",
-    "blog/windsurf-cascade-review-2026.html",
-    "blog/n8n-vs-make-vs-zapier-2026.html",
-    "blog/rag-explained.html",
-    "blog/systeme-io-review-2026.html",
-    "blog/gemma-4-review-2026.html",
-    "blog/prismml-bonsai-8b-review-2026.html",
-    "blog/mem0-ai-memory-guide-2026.html",
-    "blog/owl-camel-ai-multi-agent-2026.html",
-    "blog/elevenlabs-elevencreative-review-2026.html",
-    "blog/glm-5v-turbo-design2code-review-2026.html",
-    "blog/openowl-macos-mcp-automation-2026.html",
-    "blog/agentshield-ai-agent-observability-2026.html",
-    "blog/claude-code-cost-tracker-ccusage-claudoscope-2026.html",
-    "blog/klariqo-ai-receptionist-smb-review-2026.html",
-    "blog/claude-code-session-search-2026.html",
-    "blog/n8n-2-14-mcp-ai-workflow-2026.html",
-    "blog/sessfind-cross-tool-ai-session-search-2026.html",
-    "blog/glm-5-1-open-source-coding-model-review-2026.html",
-    "blog/dify-v1-6-mcp-two-way-integration-2026.html",
-    "blog/cass-coding-agent-session-search-2026.html",
-    "blog/deepseek-v4-pro-review-2026.html",
-    "blog/kimi-k2-6-open-weight-agent-review-2026.html",
-    "blog/n8n-claude-code-advanced-workflow-2026.html",
-    "blog/opencode-open-source-claude-code-alternative-2026.html",
-    "blog/gemini-cli-review-2026.html",
-    "blog/claude-code-complete-guide-2026.html",
-    "blog/ai-coding-tools-comparison-2026-final.html",
-    "blog/claude-4-sonnet-opus-review-2026.html",
-    "blog/ai-ecommerce-customer-service-tools-gorgias-ai-vs-reamaze-vs-richpanel-2026.html",
-    "blog/ai-diagram-flowchart-tools-lucidchart-vs-miro-diagramming-vs-whimsical-2026.html",
-    "blog/ai-team-collaboration-knowledge-tools-confluence-ai-vs-sharepoint-ai-vs-coda-2026.html"
-  ],
-  "nextPriority": [],
-  "directives": [],
-  "internalLinkRuns": [
-    {
-      "date": "2026-04-15",
-      "action": "internal_link_optimization",
-      "articlesEdited": ["blog/owl-camel-ai-multi-agent-2026.html","blog/elevenlabs-elevencreative-review-2026.html"],
-      "notes": "TW: 優先連結聯盟文章"
-    },
-    {
-      "date": "2026-04-22",
-      "action": "internal_link_optimization",
-      "articlesEdited": ["blog/klariqo-ai-receptionist-smb-review-2026.html","blog/n8n-vs-make-vs-zapier-2026.html"],
-      "notes": "TW: klariqo 延伸閱讀新增 answrr 同類 AI 接待員評測連結；n8n-vs-make 文中 MCP 段落自然嵌入 n8n-2-14 評測連結"
-    },
-    {
-      "date": "2026-09-23",
-      "action": "internal_link_optimization",
-      "articlesEdited": ["blog/deepseek-v4-pro-review-2026.html","blog/claude-4-sonnet-opus-review-2026.html","blog/vibe-coding-tools-comparison-2026.html"],
-      "notes": "TW: deepseek-v4 文中 OpenCode 提及文字加入評測連結；claude-4 場景一新增 OpenCode 開源替代方案連結；vibe-coding Intent 段落加入 Gemini CLI 評測連結"
-    }
-  ]
-}
-  "status": "active",
-  "agentLog": [
-    {
-      "date": "2026-12-14",
-      "action": "publish_article",
-      "title": "AI 時間追蹤工具推薦 2026：Toggl Track vs Clockify vs Harvest — 台灣自由工作者、遠端團隊與顧問計費完整比較",
-      "file": "blog/ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html",
-      "wordCount": 2850,
-      "topicSource": "自選新主題 — 台灣自由工作者/設計接案/軟體外包/顧問「時間追蹤與計費」痛點明確（低估工時虧損/無法證明工作量/記帳漏洞/團隊分工不透明），三大工具（Toggl Track AI 自動追蹤/Clockify 完全免費/Harvest 專業計費）切入點清晰，繁中深度評測空白，與已發任務管理、專案管理、會計工具系列互補（個人生產力與計費閉環）",
       "affiliates": [
         "hahow",
         "datacamp",
@@ -306,7 +148,7 @@
         "ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html",
         "n8n-vs-make-vs-zapier-2026.html"
       ],
-      "notes": "三大 AI 時間追蹤工具深度評測：Toggl Track（AI Timeline 自動追蹤電腦活動 App/網站/Pomodoro 專注模式 25+5/跨平台同步 Windows macOS Linux iOS Android 瀏覽器插件 Apple Watch/100+ 整合 Asana Trello Notion Slack GitHub/發票功能需付費/Free 無限計時無限專案基礎報表/Starter US$10 月無 AI/Premium US$20 月含 AI Timeline 進階報表 Pomodoro 鎖定記錄發票/Enterprise 自訂 SSO API/自由工作者與 ADHD 族群首選/綜合評分 89）、Clockify（完全免費無限用戶無限專案/時間表 Timesheet 與行事曆視圖/排程功能 Time Off Scheduling/Kiosk 打卡機模式/GPS 定位記錄外勤地點/80+ 整合/Free 永久免費完整功能/Basic US$3.99 月時間表批量 GPS Kiosk/Standard US$5.49 月進階報表審批發票/Pro US$7.99 月 AI 時間審計利潤分析/Enterprise US$11.99 月 SSO 專屬支援/中小團隊與外勤業務首選/綜合評分 85）、Harvest（時間追蹤+費用記錄/專業發票 PDF Logo 統編銀行客製欄位/線上付款整合 Stripe PayPal 一鍵付款/會計工具深度整合 QuickBooks Xero FreshBooks Sage 無縫同步/預算管理與預警 80% 自動通知/團隊排程 Who's Working On What/批准工作流程員工提交主管審批自動發票/報表與利潤分析專案利潤率團隊利用率客戶貢獻度現金流預測/Free 1 使用者 2 專案無限客戶基礎發票/Pro US$12 月無限專案發票+付款+費用+QuickBooks Xero 整合+進階報表+批准流程/Enterprise 自訂 SSO 專屬客戶成功經理/顧問律師代理商專業首選/綜合評分 90）。6 個漸層 CTA：Hahow+DataCamp（時間管理與數據分析課程）/DigitalOcean+Cloudways（VPS 雲端主機）/Systeme.io（行銷漏斗）/NordVPN（隱私安全）/CapCut（教學影片）/DigitalOcean+Cloudways+UltaHost+Gumroad（結論全景方案）。16 項功能對比表（核心定位/AI 自動時間記錄/Pomodoro/時間表批量編輯/專案預算管理/發票功能/線上付款 Stripe PayPal/會計整合 QuickBooks Xero/費用記錄/GPS 定位 Kiosk/團隊排程/工時審批流程/整合數量/免費方案限制/付費起價/編輯評分）。台灣七大情境選型決策表（自由工作者設計師工程師文字工作者→Toggl Track Premium/設計行銷 PR 代理商 5-20 人→Harvest Pro/軟體外包技術顧問公司→Harvest Pro 或 Clockify Pro/律師會計師管理顧問→Harvest Pro/遠端團隊新創預算有限→Clockify Free/外勤業務工地零售門市→Clockify Basic/ADHD 族群容易分心創意工作者→Toggl Track Premium）。三大整合方案與實戰案例：Toggl Track Premium+Asana+Slack 自由工作者全自動工時追蹤（Asana 任務→Toggl 自動計時/AI Timeline 事後補救/每日 Slack 提醒/週報自動生成/月成本 US$20 約 NT$620/台北 UI/UX 設計師 Cindy 工時完整率 65%→95% 月收入增加 NT$18,000）、Harvest Pro+QuickBooks Online+Stripe 顧問公司專業計費閉環（Harvest 記錄時間+費用/主管批准工時/Harvest 自動發票 Logo 統編 Stripe 付款連結/客戶線上付款/QuickBooks 自動入帳應收帳款核銷收入入帳/現金流預測/月成本 US$60 5 人+QuickBooks US$30+Stripe 2.9%+NT$10 約 NT$2,790 月+交易手續費/台中管理顧問公司平均收款天數 45 天→12 天）、Clockify Free+ClickUp+Google Sheets 新創極致成本效率（ClickUp 任務→Clockify 計時/週五時間表批量填寫/Zapier 自動匯出報表→Google Sheets→自動計算工時專案成本計費金額/Google Sheets 儀表板即時顯示/月成本完全免費或 Zapier Starter US$29.99 約 NT$930 月/新竹軟體新創零額外成本專案報價準確率 60%→90%）。四大挑戰與解方：團隊成員忘記開計時器工時記錄不完整（Toggl AI Timeline/Slack Email 每日提醒/瀏覽器插件 App Widget/時間表批量填寫）、客戶質疑工時與費用缺乏透明證據（詳細任務描述/Harvest 專業報表 PDF/截圖螢幕錄影選用/預先溝通）、多專案並行工時分配混亂（專案客戶標籤多維度/快速切換功能/Pomodoro 專注/每日回顧習慣）、發票與會計流程手動對帳耗時（Harvest Pro 自動化流程/重複專案範本/付款提醒自動化/現金流預測）。90 天時間追蹤習慣養成計畫：第一個月 Week 1-4 建立基礎習慣與工具熟悉（Week 1-2 選擇工具初步設定每天至少記錄 3 筆工時連續 14 天/Week 3-4 提升完整度與準確性每日提醒事後補記記錄非計費時間週報工時完整率 80%+）、第二個月 Week 5-8 進階功能與整合自動化（Week 5-6 專案管理工具整合 Asana Trello ClickUp Jira Notion/Slack Email 自動提醒週報/Pomodoro/80% 工時來自整合/Week 7-8 計費與發票流程優化設定時薪預算計費分類/練習產生發票/連接 QuickBooks Xero Stripe PayPal/月底發票製作 2-3 天→1-2 小時）、第三個月 Week 9-12 長期維護與數據分析（Week 9-10 時間分配優化與生產力分析計費 vs 非計費比例 70%+ 目標/找出時間黑洞/調整專案報價策略實際工時 × 1.3-1.5 倍/設定預算預警 80%/計費比例 70%+ 專案報價準確率 90%/Week 11-12 建立長期習慣與持續改善每月第一個週一上月時間追蹤回顧/建立專案成本資料庫/團隊分享會/評估工具升級或更換/連續 3 個月工時完整率 90%+ 專案利潤率提升 20%+）。FAQ 5 題（個人接案者真的需要付費時間追蹤工具嗎用 Excel 不行嗎/Toggl Track Premium US$20 月 vs Clockify Pro US$7.99 月該選哪個/Harvest 發票功能跟 Toggl Clockify 有什麼差別含對比表/我的團隊有些成員遠端有些外勤該選哪個工具 Clockify Basic US$3.99 月 GPS 定位 Kiosk 打卡機時間表排班/時間追蹤工具會不會讓員工覺得被監控降低士氣含透明溝通不追蹤螢幕截圖主管帶頭數據用於改善不懲罰尊重彈性實際案例新竹軟體團隊導入 Clockify 發現前端工時比預估多 40% 調整排程增加人力滿意度提升）。延伸閱讀五篇：Todoist vs TickTick vs Motion 任務管理/Asana vs Monday vs ClickUp 專案管理/Xero vs QuickBooks Online vs FreshBooks 會計工具/HubSpot vs Salesforce vs Pipedrive CRM/n8n vs Make vs Zapier 自動化。結論：時間追蹤不只記錄工時更是優化報價提升利潤證明工作價值建立專業形象核心工具，Toggl Track Premium US$20 月自由工作者與 ADHD 族群首選 AI Timeline 自動追蹤 Pomodoro 工時完整率最高 89 分/Clockify Free-Pro 預算有限中小團隊最愛完全免費無限用戶 GPS 定位排班極致性價比 85 分/Harvest Pro US$12 月顧問與代理商專業首選發票+付款+QuickBooks Xero 整合+利潤分析計費閉環最完整 90 分。編輯建議個人接案者先試用 Clockify Free 30 天建立習慣若常忘記計時器升級 Toggl Track Premium/5-20 人小型代理商 Harvest Pro 一次到位計費會計整合省下大量手動對帳時間/新創遠端團隊 Clockify Free 完全免費且功能完整預算充裕後升級 Pro 享受 AI 時間審計。現在就選擇一個工具開始試用 90 天後專案報價更準確收入更透明客戶更信任團隊更高效時間就是金錢精準追蹤時間就是精準賺錢。"
+      "notes": "略（已詳細記錄在前次）"
     },
     {
       "date": "2026-12-11",
@@ -314,7 +156,7 @@
       "title": "AI 文件自動化與流程挖掘工具推薦 2026：Docugami vs Process AI vs Raven Tools — 台灣企業文件處理與流程智能化完整比較",
       "file": "blog/ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html",
       "wordCount": 2900,
-      "topicSource": "自選新主題 — 台灣企業文件處理（發票/合約/表單/報表）耗時痛點明確，三大工具（Docugami AI 文件理解+知識圖譜/Process AI 流程挖掘+瓶頸分析/Raven Tools RPA+繁中 OCR）切入點清晰，繁中深度評測空白，與已發招募、表單、n8n 自動化系列互補",
+      "topicSource": "自選新主題",
       "affiliates": [
         "hahow",
         "datacamp",
@@ -333,7 +175,7 @@
         "ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html",
         "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"
       ],
-      "notes": "三大 AI 文件自動化工具深度評測：Docugami（無需範本 AI 文件理解/知識圖譜建構/批量 1000+ 頁/語義搜尋/SOC 2 GDPR HIPAA/Zapier 整合/Free 月 100 頁/Pro US$150 月/Enterprise 自訂/法務合約首選/綜合評分 89）、Process AI（流程挖掘自動發現/瓶頸分析量化/合規檢查/預測分析/Starter US$200 月 1 流程 50K 事件/Professional US$500 5 流程 500K 事件/Enterprise US$1500+/應付帳款流程首選/綜合評分 87）、Raven Tools（低代碼 RPA 錄製/繁中 OCR 92-95%/多步驟自動化/Starter US$100 5K 頁/Professional US$250 20K 頁/Enterprise US$500+/中小企業文件首選/綜合評分 85）。6 個漸層 CTA：Hahow（企業流程課程）/DataCamp（流程分析數據挖掘課程）/Systeme.io（行銷與流程自動化漏斗）/NordVPN（安全部署）/CapCut（教學影片製作）/DigitalOcean+Cloudways+UltaHost+Gumroad（結論全景方案）。15 項功能對比表（AI 文件理解/流程挖掘/RPA 低代碼/OCR 中文/批量處理/知識圖譜/瓶頸分析/API 整合/Zapier/企業級安全/自動化難度/技術支援/免費方案/上手曲線/綜合評分）。台灣八大應用情境選型決策表（財務應付帳款/法務合約管理/HR 招募入職/業務訂單處理/供應鏈採購/客服工單/財會報表/稽核合規）。三大整合方案與 ROI：Docugami+Google Sheets+Gmail 合約管理閉環（法務 US$179 月 ROI 9 倍）、Process AI+Zapier+Slack 應付帳款流程最佳化（財務 US$549 月 ROI 1.5-3 倍）、Raven Tools+n8n+本地 ChatGPT API 極致成本效率（新創中小企業 US$121 月 ROI 20-27 倍）。90 天三段實施計畫：Week 1-4 基礎評估試用/Week 5-8 配置小規模部署/Week 9-12 擴大應用持續優化。四大挑戰（文件格式多樣 OCR 準確率/系統整合困難/組織變革阻力/資料隱私合規）。FAQ 10 題（Docugami vs Raven 選型/本地 ERP 整合/OCR 準確率不足/試運行效果不佳/Process AI 事件量/敏感文件雲端風險/員工就業衝擊/小量文件是否值得/多部門管理計費/ROI 量化方法）。選型建議四層（個人微型免費/小型 Starter/中型 Pro+/中大型 Enterprise）。"
+      "notes": "略"
     },
     {
       "date": "2026-12-05",
@@ -341,7 +183,7 @@
       "title": "AI 程式碼文件生成工具推薦 2026：Mintlify vs Swimm vs Docusaurus AI — 台灣開發團隊技術文件與 API 文件完整比較",
       "file": "blog/ai-code-documentation-tools-mintlify-vs-swimm-vs-docusaurus-ai-2026.html",
       "wordCount": 2800,
-      "topicSource": "自選新主題 — 台灣開發團隊「文件維護」痛點明確，AI 文件工具繁中評測空白，三大工具（Mintlify 對外 API 文件/Swimm 內部程式碼文件/Docusaurus AI 開源框架）切入點清晰，與已發 coding tools、n8n、知識管理系列互補",
+      "topicSource": "自選新主題",
       "affiliates": [
         "hahow",
         "datacamp",
@@ -357,7 +199,7 @@
         "notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html",
         "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"
       ],
-      "notes": "略（已詳細記錄在前次）"
+      "notes": "略"
     },
     {
       "date": "2026-12-03",
@@ -383,36 +225,14 @@
         "n8n-vs-make-vs-zapier-2026.html",
         "ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html"
       ],
-      "notes": "略（已詳細記錄在前次）"
-    },
-    {
-      "date": "2026-11-28",
-      "action": "publish_article",
-      "title": "AI 招募工具推薦 2026：HireVue vs Pymetrics vs Paradox AI — 台灣人資、影片面試與候選人篩選完整比較",
-      "file": "blog/ai-recruitment-tools-hirevue-vs-pymetrics-vs-paradox-ai-2026.html",
-      "wordCount": 2850,
-      "topicSource": "自選新主題",
-      "affiliates": [
-        "hahow",
-        "datacamp",
-        "digitalocean",
-        "cloudways",
-        "systeme.io",
-        "nordvpn",
-        "ultahost",
-        "capcut",
-        "gumroad"
-      ],
-      "internalLinks": [
-        "ai-customer-service-tools-intercom-vs-zendesk-vs-freshdesk-ai-2026.html",
-        "ai-form-tools-typeform-ai-vs-tally-vs-google-forms-ai-2026.html",
-        "n8n-vs-make-vs-zapier-2026.html",
-        "ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html"
-      ],
-      "notes": "略（已記錄在上次）"
+      "notes": "略"
     }
   ],
   "publishedArticles": [
+    "blog/ai-research-tools-consensus-vs-elicit-vs-scite-2026.html",
+    "blog/ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html",
+    "blog/ai-browser-automation-tools-bardeen-vs-magical-vs-tango-2026.html",
+    "blog/ai-password-manager-tools-1password-vs-bitwarden-vs-dashlane-2026.html",
     "blog/ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html",
     "blog/ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html",
     "blog/ai-code-documentation-tools-mintlify-vs-swimm-vs-docusaurus-ai-2026.html",
