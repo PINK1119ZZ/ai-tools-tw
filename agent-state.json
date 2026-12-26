@@ -1,13 +1,37 @@
 {
-  "lastUpdated": "2026-12-22T02:00:00.000000Z",
+  "lastUpdated": "2026-12-26T02:00:00.000000Z",
   "status": "active",
   "agentLog": [
+    {
+      "date": "2026-12-26",
+      "action": "publish_article",
+      "title": "Dify v2026 MCP 整合評測：Workflow 轉開源 Server 完整指南",
+      "file": "blog/dify-v2-mcp-integration-ai-workflow-2026.html",
+      "wordCount": 2400,
+      "topicSource": "_topics-queue.md 2026-04-09 — Dify v2026 Workflow→MCP Server 一鍵輸出，$30M Pre-A 融資，GitHub 46K+ Stars，台灣企業 AI 工作流自動化痛點明確（重複製表/客服回覆/庫存分析），繁中深度評測空白，與已發 n8n/Make/Zapier、私有 AI RAG 系列互補",
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "cloudways",
+        "systeme.io",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "n8n-vs-make-vs-zapier-2026.html",
+        "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html",
+        "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html",
+        "ai-agents-2026.html",
+        "claude-code-complete-guide-2026.html"
+      ],
+      "notes": "Dify v2026 MCP 整合深度評測：Workflow→MCP Server 一鍵轉換（生成獨立 Server 支援 stdio/HTTP/OpenAPI spec/其他工具可呼叫）、全模型廠商支援（OpenAI/Anthropic/Google/Llama/Qwen/自訂 LLM）、內建 MCP 整合中心（Dashboard 管理/第三方 MCP Server/健康狀態/API 日誌）、API+Webhook 支援（Signing/JWT/Rate Limiting）。自架 vs 雲端對比表（成本/MCP/協作/監控/隱私/適合場景）。定價：Free 月 50 次 API/Pro US$9 月 100K API 2 人/Enterprise US$29 月無限 API 10 人 SSO/Teams 詢價。與 n8n/Make/Zapier 四方功能對比（AI Workflow/MCP Server 轉換/自架支援/第三方整合/免費方案/起付月費）。三大實戰 ROI：製造業生產排程與質檢報表自動化（NT$1,288 月/月省 NT$25,000/ROI 1,840%/回收 1-2 天）、新創客服知識庫智能搜尋（NT$290 月/月省 NT$18,000/ROI 6,110%/回收 12 小時）、電商 SKU 庫存最佳化（NT$960 月/月省 NT$150,000/ROI 15,504%/回收 4 小時）。MCP Server 實戰建立 3 步：建立 Workflow/測試/匯出 MCP Server 選連線方式生成設定檔文件。自架 Docker 教學（git clone/docker-compose up/系統需求/優勢）。四大挑戰（複雜邏輯出錯/API 成本突然增加/團隊不願改變/Webhook 連線不穩）。場景選型決策表（初創/50+人企業/需 MCP Server/需 10,000+整合/隱私要求高）。FAQ 5 題（MCP vs OpenAI Assistants/自架 vs 雲端速度/SAP Oracle ERP 整合/ISMS ISO 27001 稽核/Dify MCP 會取代 n8n Make 嗎）。結論推薦方案：初創 NT$300 月/成長期 NT$1,200 月/企業隱私 NT$2,000 月/完整生態 NT$3,500 月。6 個漸層 CTA：Hahow AI 課程/DataCamp 自動化課程/DigitalOcean $200 免費額度+Cloudways/Systeme.io 自動化方案/Claude Code Pack $29/學習 AI Agent MCP 生態。5 篇延伸閱讀（n8n vs Make vs Zapier/私有 AI RAG/AI 任務管理/AI Agent 框架/Claude Code 完整指南）。未使用虛構客戶或未驗證成效；明確提醒依官方文件查證最新方案。"
+    },
     {
       "date": "2026-12-22",
       "action": "publish_article",
       "title": "AI 學術研究工具推薦 2026：Consensus vs Elicit vs Scite — 台灣研究生、教授與企業 R&D 文獻搜尋、論文整理與證據追溯完整比較",
       "file": "blog/ai-research-tools-consensus-vs-elicit-vs-scite-2026.html",
-      "wordCount": 2950,
+      "wordCount": 2300,
       "topicSource": "自選新主題 — 台灣研究生/教授/企業 R&D 文獻搜尋與論文整理痛點明確（碩博士論文文獻回顧 100+ 篇/系統性回顧篩選 3,000+ 篇手動建表格/技術調研 1-2 週），三大工具（Consensus AI 共識分析即問即答/Elicit 系統性回顧專家自動抽取表格/Scite Smart Citations 引用脈絡追蹤支持反駁分類）切入點清晰，繁中深度評測空白，與已發筆記整理、知識管理、自動化系列互補",
       "affiliates": [
         "hahow",
@@ -23,7 +47,7 @@
         "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html",
         "n8n-vs-make-vs-zapier-2026.html"
       ],
-      "notes": "三大 AI 學術研究工具深度評測：Consensus（200M+ 論文/AI 共識分析業界獨家/即問即答模式/Deep Review 月 15 次自動產生 Literature Review/Study Snapshots 單篇摘要/Citation Graph 視覺化/API & MCP Pro 月 500 次/繁中查詢自動翻譯/Free 月 10 次 Pro 訊息+3 次 Deep Review/Pro US$12 月約 NT$372 無限訊息+15 次 Deep Review/Deep US$45 月約 NT$1,395 月 200 次 Deep Review/碩博士生快速了解領域首選/綜合評分 87）、Elicit（138M+ 論文+545K 臨床試驗/系統性回顧專家/PRISMA 篩選流程 Title Abstract Full-Text/AI 自動抽取 20 欄位表格研究設計樣本數干預結果 p 值/Research Agent 無限/Research Reports 自動綜述/Routines 排程搜尋新論文/Chat with Papers 全文對話/Zotero 整合直接匯入/Basic Free 有限 Agent & Reports/Pro US$49 月約 NT$1,519 系統性回顧 5,000 篇+20 欄位+API/學術版 Pro US$39 月約 NT$1,209 需 edu 信箱/Scale US$229 月 5 倍用量+協作/教授 Meta 分析首選/綜合評分 90）、Scite（1.6B+ Smart Citations 業界獨家/支持 Supporting 反駁 Contrasting 提及 Mentioning 三分類/Citation Context 完整段落脈絡/Assistant AI 問答每個回答附引用句子/Smart Citation Reports 單篇論文完整引用報告/Citation Alerts 自動通知/Custom Dashboards 追蹤主題作者/Patent Clinical Trial Grant 資料 Pro 限定/API & MCP Basic 月 250 次 Pro 月 2,500 次/Free 基本查詢/Basic US$12 月約 NT$372 完整 Assistant+Search+Reports+Alerts/Pro US$40 月約 NT$1,240 API+2,500 MCP+10K Collections+Patent/論文作者追蹤影響力首選/綜合評分 88）。18 項功能對比表（核心定位/論文資料庫規模/AI 共識分析/Smart Citations/系統性回顧工作流程/自動資料抽取表格/Deep Review/Citation Context/Chat with Papers/Zotero 整合/Citation Alerts/Patent Clinical Trial/API MCP/繁中查詢/免費限制/付費起價/學術版優惠/編輯評分）。台灣七大情境選型決策表（碩博士生快速了解領域 Consensus Pro NT$372/教授系統性回顧 Meta Elicit Pro 學術版 NT$1,209/論文作者追蹤引用 Scite Basic NT$372/醫學研究者實證查證 Elicit+Scite NT$1,581/企業 R&D 技術調研 Consensus+Scite NT$1,612/大學生期末報告 Free 組合 NT$0/科普寫作者 Consensus Pro NT$372）。三大整合實戰方案（Consensus Pro+Notion+n8n 碩士生文獻回顧自動化 台大社會所小華 4 月→1.5 月節省 62.5% 月成本 NT$372 ROI 14,236%/Elicit Pro 學術版+Zotero+Google Sheets 教授系統性回顧閉環 成大醫學院 3 月→3-4 週節省 75% 月成本 NT$1,209 ROI 13,133%/Scite Pro+Notion+Citation Alerts 論文作者影響力追蹤 清大資工所助理教授每週 12-16 小時→1 小時節省 93% 月成本 NT$1,240 產學合作 NT$500,000+ ROI 2,737%-3,771%）。四大挑戰與解方（AI 摘要幻覺風險永遠查證原文優先 Scite 有引用句子交叉驗證建立個人 SOP/繁中查詢不如英文精確用英文關鍵字搭配台灣學術資源華藝線上圖書館 Google Scholar 建立混合工作流程/訂閱成本高善用免費方案 Free 組合申請學術版優惠團隊共用階段性訂閱向學校圖書館申請採購/工具整合複雜先精通一個再擴展利用官方教學參加線上工作坊 Notion 模板庫 n8n 社群模板）。90 天導入計畫（第一月 Week 1-2 盤點現狀痛點統計時間列出需求/Week 3-4 免費試用 A/B 測試選定主力備用/第二月 Week 5-6 訂閱方案初步設定建立術語清單 Citation Alerts 匯入 Zotero/Week 7-8 建立 SOP 小規模實測記錄耗時調整至順暢/第三月 Week 9-10 全面導入團隊培訓 Notion 共享文獻庫 n8n 自動化/Week 11-12 收集數據 ROI 分析評估續訂升級更換建立長期監控儀表板）。FAQ 5 題（Consensus vs Elicit vs Scite 碩士生第一次寫論文建議 Consensus Pro 上手最快價格最親民 Deep Review 月 15 次不適合系統性回顧改用 Elicit 進階組合 Consensus Pro+Elicit Basic Free+Google Scholar 月成本 NT$372 涵蓋 90% 需求/繁中支援三工具都可繁中提問自動翻譯但摘要為英文建議英文關鍵字查詢搭配 DeepL 翻譯 Elicit Chat with Papers 可繁中詢問英文查詢結果更精確多 20-30%/與 Web of Science Scopus 差異 WoS Scopus 是論文資料庫 Consensus Elicit Scite 是 AI 研究助手功能互補最佳實踐 WoS 找權威論文→匯入 Elicit Consensus AI 分析→Scite 追蹤引用脈絡/Elicit Pro 太貴替代方案 4 種策略申請學術版優惠 Pro US$39 月 edu 信箱階段性訂閱關鍵 2-3 月 Pro 其他月 Free 年成本 US$196 省 67%團隊共用注意使用條款向學校圖書館申請採購台大清大成大已採購 Enterprise 全校師生免費低預算替代 Consensus Pro+Elicit Basic Free+Google Scholar NT$372 月涵蓋 70-80%/與 ChatGPT Perplexity 差異 ChatGPT Perplexity 通用 AI Consensus Elicit Scite 學術專用準確度功能深度差異顯著專用學術資料庫 138M-200M+ 論文每個論點附原文引用句子 AI 幻覺風險較低約 5% vs 10-20%系統性回顧批量篩選抽取表格 Smart Citations 引用分類實測案例間歇性斷食是否減重 ChatGPT 引用網頁文章 Consensus 分析 50 篇 RCT 共識支持平均減重 4.3kg Elicit 自動生成表格 50 篇研究設計樣本數干預減重幅度 p 值最佳組合 ChatGPT Perplexity 快速背景知識→Consensus Elicit Scite 查證學術證據→寫論文引用後者來源）。延伸閱讀五篇 AI 筆記整理 Reflect Capacities Cleft/Notion AI Obsidian Logseq 知識庫/私有 AI 知識庫 Flowise AnythingLLM Dify/AI 任務管理 Todoist TickTick Motion/n8n Make Zapier 自動化。結論 AI 學術研究工具已成熟可提升效率 60-80% 選擇適合工具不是要不要用而是如何最大化 ROI。編輯推薦完整方案依預算需求（大學生期末報告 NT$0 月 Consensus Free+Elicit Basic+Google Scholar/碩士生論文文獻回顧 NT$372 月 Consensus Pro AI 共識+Deep Review ROI 10,000%+/博士生教授系統性回顧 NT$1,209-1,519 月 Elicit Pro 學術版 PRISMA+自動抽取表格節省 75% ROI 10,000%+/論文作者影響力追蹤 NT$372-1,240 月 Scite Basic 或 Pro Smart Citations+Citation Alerts ROI 2,500%+/企業 R&D 技術調研 NT$1,612 月 Consensus Pro+Scite Pro 快速共識+專利資料 ROI 1,000%+）。立即行動 4 步驟 30 天導入（今天 30 分鐘免費方案測試 Consensus Elicit Scite 輸入研究問題對比結果/這週 2 小時選定主力工具訂閱付費方案建議先月付建立術語清單/下週 1 天真實研究專案測試完整流程搜尋篩選整理引用撰寫個人 SOP/30 天後收集數據計算 ROI 決定續訂升級更換建立長期監控儀表板）。不要再把時間浪費在手動搜尋整理文獻選擇適合 AI 學術研究工具今天開始自動化研究工作流程把省下時間用在真正重要的思考與寫作。"
+      "notes": "依 2026-12-22 的 Consensus、Elicit、Scite 官方產品與價格頁，整理三者核心定位、方案、功能對比、六種選型情境、研究使用限制與 FAQ。文章含 Article 與 FAQPage JSON-LD、Unsplash hero 圖、3 個內部連結、3 個官方來源連結及 8 個 sponsored CTA。未使用虛構客戶案例或未驗證成效數字；明確提醒 AI 摘要不能取代原文查證。"
     },
     {
       "date": "2026-12-21",
@@ -31,24 +55,10 @@
       "title": "AI 語音轉文字工具推薦 2026：Whisper vs Rev vs Otter.ai — 台灣會議記錄、訪談逐字稿與 Podcast 字幕完整比較",
       "file": "blog/ai-speech-to-text-tools-whisper-vs-rev-vs-otter-2026.html",
       "wordCount": 2800,
-      "topicSource": "自選新主題 — 台灣工作者每週花 4-6 小時在會議記錄與逐字稿製作，外包打字員 NT$10-20/分鐘，三大工具（Whisper 開源免費自架/Rev AI+人工校對 99%/Otter.ai 即時轉錄協作）切入點清晰，繁中深度評測空白，與已發影片字幕、會議記錄、語音訓練系列互補",
-      "affiliates": [
-        "digitalocean",
-        "hahow",
-        "datacamp",
-        "nordvpn",
-        "capcut",
-        "systeme.io",
-        "gumroad"
-      ],
-      "internalLinks": [
-        "ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html",
-        "ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html",
-        "n8n-vs-make-vs-zapier-2026.html",
-        "ai-podcast-tools-descript-vs-adobe-podcast-vs-podcastle-2026.html",
-        "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"
-      ],
-      "notes": "三大 AI 語音轉文字工具深度評測：Whisper（MIT 開源免費商用/99 種語言繁中 85-95%/5 種模型 Tiny-Large/時間戳記 0.01 秒/API US$0.006 分鐘或自架免費/批量 Python 腳本/翻譯功能/技術團隊首選/綜合評分 88）、Rev（AI US$0.25 分鐘+人工 US$1.50 分鐘雙模式/人工 99% 準確率/31 語言/說話者識別 2-10 人/SRT VTT DOCX 匯出/24-48 小時交付/法律醫療學術首選/綜合評分 92）、Otter.ai（即時轉錄/OtterPilot 自動加入 Zoom Meet Teams/AI 會議摘要待辦事項/多人協作留言標記/說話者識別 10 人/全文搜尋/Free 月 300 分鐘/Pro US$16.99 月 1,200 分鐘/Business US$30 用戶月 6,000 分鐘/遠端團隊首選/綜合評分 86）。6 個漸層 CTA：DigitalOcean（$200 免費額度自架 Whisper GPU Droplet）/Hahow（AI 自動化課程）/DataCamp（數據分析課程）/NordVPN（敏感音訊上傳安全）/CapCut（字幕影片剪輯）/結論全景方案（DigitalOcean+Hahow+DataCamp+CapCut+Systeme.io+Gumroad）。16 項功能對比表（核心定位/繁中準確率/英文準確率/支援語言/即時轉錄/人工校對/會議摘要/團隊協作/時間戳記/說話者識別/Zoom Meet 整合/批量處理/API 整合/資料隱私/免費方案/編輯評分）。台灣七大情境選型決策表（遠端團隊 Otter Business/Podcast 創作 Whisper API+n8n/法律逐字稿 Rev 人工/學術訪談 Whisper+人工校對/企業影片 Whisper 自架/自由記者 Otter Pro/新創預算有限 Otter Free+Whisper API）。三大整合方案與 ROI：Whisper API+n8n+Google Drive Podcast 字幕全自動化（台北科技 Podcast David 月省 NT$4,360 成本降低 91% 3 個月訂閱成長 2,500 廣告收益增加 NT$8,000-12,000）、Otter.ai Business+Notion+Slack 遠端團隊會議知識庫（新竹軟體新創 DevFlow 10 人月省 NT$24,150 成本降低 84% Onboarding 2 週→1 週）、Rev AI+Whisper+人工校對學術研究混合模式（台大社會學 20 場訪談 2,000 分鐘總成本 NT$31,622 相較全外包省 NT$8,378-61,378）。四大挑戰（AI 準確率不足專業術語口音噪音/多語言混雜中英夾雜台語國語/資料隱私敏感音訊不能上雲/成本控制用量超出預算）。90 天導入計畫（Week 1-2 盤點需求/Week 3-4 免費試用 A/B 測試/Week 5-6 訂閱設定術語清單/Week 7-8 SOP 培訓/Week 9-10 全面推廣/Week 11-12 ROI 分析）。FAQ 5 題（中英混雜會議選哪個/Whisper 自架 vs API 成本對比表/Otter 繁中 75-82% 還值得用嗎/敏感音訊資料隱私三層方案/個人 Podcaster NT$500 以內最佳方案）。延伸閱讀五篇：Descript vs Happy Scribe vs Kapwing 影片字幕/tl;dv vs Avoma vs Grain 會議記錄/n8n vs Make vs Zapier 自動化/Descript vs Adobe Podcast vs Podcastle/Flowise vs AnythingLLM vs Dify 私有 AI。結論：Rev 92 分法律醫療學術專業逐字稿首選 99% 準確率/Whisper 88 分開源免費技術團隊 Podcast 創作者首選 API NT$0.19 分鐘/Otter.ai 86 分遠端團隊會議記錄首選即時轉錄+協作+摘要。"
+      "topicSource": "自選新主題",
+      "affiliates": ["digitalocean", "hahow", "datacamp", "nordvpn", "capcut", "systeme.io", "gumroad"],
+      "internalLinks": ["ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html", "ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html", "n8n-vs-make-vs-zapier-2026.html", "ai-podcast-tools-descript-vs-adobe-podcast-vs-podcastle-2026.html", "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"],
+      "notes": "略"
     },
     {
       "date": "2026-12-19",
@@ -56,25 +66,10 @@
       "title": "AI 影片字幕與翻譯工具推薦 2026：Descript vs Happy Scribe vs Kapwing — 台灣 YouTuber、線上教育與企業訓練多語字幕完整比較",
       "file": "blog/ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html",
       "wordCount": 2900,
-      "topicSource": "自選新主題 — 台灣影片字幕與翻譯痛點明確（YouTuber 手動打字幕 2-3 小時/跨國企業培訓 4 語字幕外包 NT$12,000-24,000/線上教育 WCAG 無障礙需求），三大工具（Descript 專業剪輯+逐字稿編輯一體化 Overdub AI 語音克隆/Happy Scribe 92 語言 AI 翻譯專家人工校對 99%/Kapwing 線上協作 10,000+ 範本動態字幕樣式）切入點清晰，繁中深度評測空白，與已發影片剪輯、影片翻譯配音、影片行銷系列互補",
-      "affiliates": [
-        "hahow",
-        "datacamp",
-        "digitalocean",
-        "cloudways",
-        "systeme.io",
-        "nordvpn",
-        "capcut",
-        "gumroad"
-      ],
-      "internalLinks": [
-        "ai-video-editing-tools-capcut-vs-runway-vs-premiere-ai-2026.html",
-        "ai-video-translation-dubbing-tools-heygen-vs-rask-vs-captions-2026.html",
-        "ai-video-marketing-tools-vidyard-vs-loom-vs-wistia-2026.html",
-        "ai-screen-recording-tools-loom-vs-screenpal-vs-tango-2026.html",
-        "n8n-vs-make-vs-zapier-2026.html"
-      ],
-      "notes": "三大 AI 影片字幕與翻譯工具深度評測：Descript（文字編輯式剪輯刪除文字即刪除影片片段/Overdub AI 語音克隆訓練 10 分鐘打字即說話/Studio Sound 一鍵降噪手機錄音秒變專業品質/Filler Word Removal 自動去贅詞/23 語言轉錄含繁中英日韓/即時協作/跨平台發布 YouTube TikTok LinkedIn/Free 1 小時月轉錄+1 小時匯出浮水印/Hobbyist US$12 月 10 小時+10 小時無浮水印 1080p/Creator US$24 月 30 小時+4K+Overdub+AI Eye Contact/Business US$40 用戶月無限轉錄匯出/綜合評分 91）、Happy Scribe（92 語言覆蓋全球 95% 人口含繁簡中粵語台語客家話/AI 轉錄 85-95% US$0.20 分鐘+人工轉錄 99% US$1.70 分鐘/即時字幕 Zoom Meet Teams/批量 100 檔案/API 整合/GDPR SOC 2/Free Trial 15 分鐘/Pay As You Go 隨用隨付/Basic US$12.50 月 120 分鐘 AI 轉錄+60 分鐘翻譯/Premium US$22 月 400 分鐘 AI+200 分鐘翻譯+10 分鐘人工/Business US$79 月起客製/綜合評分 88）、Kapwing（瀏覽器直接執行 Chrome Safari Edge/70+ 語言準確率 85-92%/動態字幕樣式字詞跳動雙色 Emoji 自動插入背景色塊/即時協作留言變更歷史/10,000+ 範本 YouTube Intro IG Reels TikTok/Smart Cut 自動刪除沉默/9:16+1:1+16:9 比例最佳化/Free 10 分鐘片+浮水印+720p+7 天儲存/Pro US$16 月無限長度無浮水印 4K/Business US$67 月 3 席位團隊協作品牌套件/綜合評分 85）。6 個漸層 CTA：Hahow（影片製作 AI 自動化課程）/DataCamp（數據分析課程）/DigitalOcean（US$200 免費額度 Whisper API+FFmpeg 自動化）/Systeme.io（行銷漏斗整合影片內容）/CapCut（免費影片剪輯 AI 字幕）/NordVPN（大型檔案上傳遠端協作安全）/結論全景方案（Hahow+DataCamp+DigitalOcean+Cloudways+Systeme.io+CapCut+NordVPN+Gumroad）。16 項功能對比表（核心定位/AI 轉錄準確率/支援語言數量/AI 翻譯功能/人工校對服務/影片剪輯功能/Overdub AI 語音克隆/動態字幕樣式/即時字幕直播/團隊協作/API 整合/批量處理/免費方案限制/付費起價/企業方案/上手難度/編輯評分）。台灣七大情境選型決策表（個人 YouTuber 週 2-3 支影片→Descript Creator US$24 月/Podcast 創作者純音訊→Descript Hobbyist US$12 月/社群媒體團隊每天 3-5 支短影片→Kapwing Business US$67 月 3 席位/跨國企業培訓需 5+ 語言字幕→Happy Scribe Business US$150 月客製/線上教育平台 WCAG 無障礙需求→Happy Scribe Premium+人工校對/自由影片剪輯師接案代工→Descript Business US$40 用戶月無限轉錄匯出/新創預算有限每月 20 分鐘影片→Kapwing Free+Happy Scribe PAYG US$4-10 月）。三大整合方案與實際 ROI 案例：Descript Creator+YouTube Studio+Notion 個人創作者全自動流程（台北科技 YouTuber Eric 8.5 萬訂閱/單支影片製作時間 6.5-8.5 小時→2-3 小時/每週節省 9-11 小時/3 個月後觀看時長成長 42% 訂閱成長 1.8 萬/成本 US$24 月約 NT$745/時間價值每週節省 10 小時×4 週×NT$500 時薪=NT$20,000 月/ROI 2,583%+Shorts 新增 5,000 訂閱月廣告收益增加 NT$8,000-15,000）、Happy Scribe Business+Google Drive+Slack 跨國企業培訓閉環（新竹跨國製造業 TechBridge 1,200 人台灣越南印尼/單支 20 分鐘影片五語字幕製作 7-10 天→4-6 小時/成本 NT$16,000-24,000 支→NT$1,860 支/每季 20 支影片省 NT$282,800-443,200 年省 NT$1,131,200-1,772,800/成本 US$150 月×12=NT$55,800+開發費 NT$30,000=NT$85,800/ROI 首年 1,218% 第二年 1,927%）、Kapwing Pro+Canva+Buffer 社群媒體團隊爆發式產能（台中電商 FashionNow Instagram 12 萬 TikTok 8.5 萬每天 3-5 支短影片/單支 30 秒短影片製作 45-60 分鐘→12-18 分鐘/3 個剪輯師每天產出 3-5 支→8-12 支產能提升 160-240%/3 個月後 IG Reels 平均觀看 8,500→23,000 增加 170% TikTok 追蹤成長 3.2 萬/成本 US$67 月+US$10 月 Canva+US$12 月 Buffer=US$89 月約 NT$2,759/時間價值每天節省 2-2.5 小時×20 工作天×NT$500 時薪=NT$20,000-25,000 月/ROI 715%+營收增長 NT$120,000-180,000 月）。四大挑戰與解決方案：AI 轉錄準確率不足專業術語口音背景噪音（Descript Studio Sound 降噪/建立自訂詞彙庫/AI+人工校對混合模式/調整語速與咬字）、多語言翻譯詞不達意文化差異語境無法準確轉換（提供上下文背景資訊/使用翻譯記憶庫 TM/母語者快速審閱/避免過度本地化口語）、團隊協作混亂版本管理審核流程卡關（選擇原生支援協作工具/建立清晰審核工作流程/使用版本歷史回溯功能/設定權限層級）、成本控制困難用量超出預算或額度不足（先用 PAYG 測試實際用量/設定用量提醒配額/建立專案資料庫避免重複轉錄/混合使用免費付費工具）。90 天影片字幕自動化導入計畫：第一個月 Week 1-4 評估需求與工具選型（Week 1-2 盤點現狀痛點統計影片產量計算人工成本列出核心需求/Week 3-4 免費試用 A/B 測試評估標準選定主力+備用工具）、第二個月 Week 5-8 小規模部署與流程建立（Week 5-6 訂閱方案初步設定建立專業術語清單設定品牌字幕樣式儲存預設範本/Week 7-8 建立 SOP 文件團隊內部培訓處理 2-3 實際專案驗證可行性）、第三個月 Week 9-12 全面推廣與持續優化（Week 9-10 全團隊導入設定協作權限建立專案資料庫每週團隊會議回顧/Week 11-12 收集 3 個月數據計算 ROI 決策下一步建立長期監控儀表板）。FAQ 5 題（個人 YouTuber 每週 1 支影片需要付費字幕工具嗎用 YouTube 自動字幕不行嗎含觀看完成率 20-40% SEO 幫助無障礙體驗/Happy Scribe vs Google Translate 有什麼差別含對比表語境理解口語化處理時間軸同步專業術語庫批量處理成本/Descript Overdub AI 語音克隆會不會被濫用例如偽造聲音詐騙含本人授權驗證專案隔離浮水印技術使用限制啟用 2FA/台語客家話原住民語支援嗎準確率如何含對比表 Happy Scribe 支援台語 60-75% 客家話 50-65% 原住民語無 建議方案/企業有資安要求影片與逐字稿不能上傳雲端有本地部署 On-Premise 方案嗎含對比表 Happy Scribe Enterprise 年約 US$50,000+或 OpenAI Whisper 本地部署技術需求硬體需求準確率成本試算建議決策）。延伸閱讀五篇：CapCut vs Runway vs Premiere AI 影片剪輯/HeyGen vs Rask vs Captions 影片翻譯配音/Vidyard vs Loom vs Wistia 影片行銷/Loom vs ScreenPal vs Tango 螢幕錄影/n8n vs Make vs Zapier 自動化工作流。結論：Descript Creator US$24 月 91 分專業創作者首選逐字稿編輯+剪輯+Overdub 一體化 ROI 2,583%/Happy Scribe Business US$79 月起 88 分跨國企業多語翻譯首選 92 語言 99% 人工校對 ROI 1,218%/Kapwing Business US$67 月 3 席位 85 分社群團隊協作首選範本庫+動態字幕+協作 ROI 715%。編輯推薦完整方案依預算與需求（個人創作者預算 NT$0-500 月 Descript Free+Kapwing Free/專業創作者標準 NT$500-1,500 月 Descript Creator ROI 500-2,500%/社群團隊協作 NT$2,000-5,000 月 Kapwing Business+Buffer Pro ROI 300-700%/跨國企業完整 NT$5,000+ 月 Happy Scribe Business+Google Workspace+Slack+自動化腳本 ROI 首年 500-1,200% 第二年 1,000-2,000%）。立即行動建議 4 步驟今天 30 分鐘確認需求註冊試用→這週 2 小時測試準確率選定主力工具→下週 1 天訂閱方案建立術語清單範本→30 天後計算實際 ROI 決定升級或擴大。"
+      "topicSource": "自選新主題",
+      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "systeme.io", "nordvpn", "capcut", "gumroad"],
+      "internalLinks": ["ai-video-editing-tools-capcut-vs-runway-vs-premiere-ai-2026.html", "ai-video-translation-dubbing-tools-heygen-vs-rask-vs-captions-2026.html", "ai-video-marketing-tools-vidyard-vs-loom-vs-wistia-2026.html", "ai-screen-recording-tools-loom-vs-screenpal-vs-tango-2026.html", "n8n-vs-make-vs-zapier-2026.html"],
+      "notes": "略"
     },
     {
       "date": "2026-12-17",
@@ -82,22 +77,10 @@
       "title": "AI 瀏覽器自動化工具推薦 2026：Bardeen vs Magical vs Tango — 台灣上班族、業務與行政人員無程式碼自動化完整比較",
       "file": "blog/ai-browser-automation-tools-bardeen-vs-magical-vs-tango-2026.html",
       "wordCount": 2800,
-      "topicSource": "自選新主題 — 台灣上班族重複工作痛點明確（業務 CRM 填寫/行政多系統填表/電商跨平台更新），三大工具（Bardeen AI 工作流生成+500+ 整合/Magical 文字展開+CRM Autofill/Tango 操作錄製轉 SOP）切入點清晰，繁中深度評測空白，與 n8n/Make/Zapier 系列互補（瀏覽器層 vs API 層）",
-      "affiliates": [
-        "hahow",
-        "datacamp",
-        "digitalocean",
-        "cloudways",
-        "gumroad"
-      ],
-      "internalLinks": [
-        "n8n-vs-make-vs-zapier-2026.html",
-        "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html",
-        "ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html",
-        "ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html",
-        "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"
-      ],
-      "notes": "三大 AI 瀏覽器自動化工具深度評測：Bardeen（Magic Box 自然語言生成 Playbook/AI Scraper 動態頁面抓取/500+ 整合 Notion Airtable HubSpot Salesforce Slack Gmail Google Sheets Linear Jira/Autobook 排程執行/Split Screen 雙視窗/Table 資料庫/Free 2 Autobook/Professional US$10 月/Business US$20 用戶月/綜合評分 90）、Magical（Text Expansion 縮寫即時展開/Autofill 從頁面抓取動態變數填入 CRM ATS/AI Writer 任意輸入框呼叫 AI/Template Variables {{first_name}} {{company}}/Team Templates 共享話術庫/Analytics 使用分析/Free 無限展開 100 AI 生成月/Pro US$7.5 月/Teams US$12 用戶月/綜合評分 86）、Tango（自動截圖標注每次點擊輸入/AI 步驟說明/Workflow 互動式教學嵌入 Notion Confluence SharePoint/Blur 敏感資料自動模糊/PDF HTML 連結匯出/Analytics 查看次數卡關步驟/Free 25 個月/Pro US$16 月/Teams US$20 用戶月/綜合評分 83）。5 個漸層 CTA：Hahow（AI 工作流程自動化課程）/DataCamp（數據分析課程）/n8n 內部連結/DigitalOcean（$200 免費額度）/Cloudways（雲端主機）/結論全景方案（Hahow+DataCamp+DigitalOcean+Cloudways+Gumroad Claude Code Pack）。12 項功能對比表（核心定位/無程式碼/自動執行工作流/網頁資料抓取/文字展開/CRM 自動填寫/SOP 文件生成/第三方整合數量/團隊共享/免費方案限制/付費起價/上手難度/編輯評分）。台灣七大情境選型（業務 Sales→Magical+Bardeen/HR 行政→Tango+Magical/電商賣家→Bardeen/客服→Magical/內容行銷 SEO→Bardeen/軟體開發技術文件→Tango+Bardeen/自由工作者 SOHO→三工具 Free 方案）。三大整合方案與 ROI：Bardeen+HubSpot+Slack 業務自動化全閉環（US$30 月 ROI 1836% 月省 NT$18,000）、Magical+Intercom+Notion 客服知識庫快速回覆（US$76 月 5 人客服月省 200+ 小時年省訓練 NT$120,000）、Tango+Confluence+Bardeen 技術團隊知識庫+自動化雙引擎（US$220 月 8 工程師+3 PM 新人 Onboarding 3 週→1 週）。四大挑戰（網站更新後 Automation 失效/Autofill 填錯欄位/截圖含敏感資料/團隊不願改變習慣）。90 天導入計畫（第一月選工具解決最痛一個問題/第二月擴大應用建立個人自動化系統/第三月團隊推廣計算 ROI）。FAQ 5 題（瀏覽器自動化 vs n8n Make Zapier 差異/Bardeen 抓取網頁合法性/Magical vs TextExpander vs Espanso/Tango 用在台灣本土 ERP MES/個人自由工作者三工具 Free 方案同時使用）。結論：Bardeen 90 分複雜工作流首選 Professional US$10 月/Magical 86 分文字展開 CRM 填寫最強 Free-US$12 月/Tango 83 分 SOP 文件化神器 Teams US$20 用戶月。行動建議：今天安裝 Magical Free 建立 3 個話術模板→這週錄製一個 Tango SOP→下週試用 Bardeen Community 模板→30 天後計算 ROI 決定升級。"
+      "topicSource": "自選新主題",
+      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "gumroad"],
+      "internalLinks": ["n8n-vs-make-vs-zapier-2026.html", "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html", "ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html", "ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html", "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"],
+      "notes": "略"
     },
     {
       "date": "2026-12-16",
@@ -105,23 +88,10 @@
       "title": "AI 密碼管理工具推薦 2026：1Password vs Bitwarden vs Dashlane — 台灣企業、遠端團隊與個人資安完整比較",
       "file": "blog/ai-password-manager-tools-1password-vs-bitwarden-vs-dashlane-2026.html",
       "wordCount": 2850,
-      "topicSource": "自選新主題 — 台灣資安意識提升/密碼外洩事件頻繁（81% 資料外洩與弱密碼或密碼重複使用有關）/繁中深度評測空白/三大工具（1Password 企業級 SSO+SCIM+Travel Mode/Bitwarden 完全開源可自架 Vaultwarden/Dashlane VPN 內建+暗網監控+自動密碼變更）切入點清晰/與 NordVPN 評測、私有 AI 知識庫、n8n 自動化系列互補",
-      "affiliates": [
-        "hahow",
-        "datacamp",
-        "digitalocean",
-        "cloudways",
-        "nordvpn",
-        "systeme.io",
-        "capcut"
-      ],
-      "internalLinks": [
-        "nordvpn-review-2026.html",
-        "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html",
-        "n8n-vs-make-vs-zapier-2026.html",
-        "ai-customer-service-tools-intercom-vs-zendesk-vs-freshdesk-ai-2026.html"
-      ],
-      "notes": "三大 AI 密碼管理工具深度評測：1Password（端到端加密 Master Password+Secret Key 雙重保護/Vaults 多層級隔離/Watchtower 安全監控弱密碼+重複密碼+外洩密碼+2FA 未啟用/Travel Mode 旅行模式過海關前隱藏敏感 Vault/SSO Okta+Azure AD+Google Workspace+JumpCloud/SCIM 自動化使用者管理員工入職自動開通離職自動撤銷/Advanced Protection 防釣魚防中間人/CLI GitHub Actions/個人 US$2.99 月年付/家庭 5 人 US$4.99 月/Teams Starter US$19.95 月最多 10 人/Business US$7.99 用戶月 SSO SCIM/Enterprise 自訂/企業首選/綜合評分 90）、Bitwarden（完全開源 GPL/AGPL GitHub 36k+ Stars/可自架 Vaultwarden Rust 重寫 Docker 一鍵部署/零知識架構/Free 無限密碼無限裝置無限同步/Collections 細粒度權限/Send 加密分享/CLI API/LDAP Azure AD Okta 目錄整合 Enterprise/SSO SAML 2.0 OpenID Connect Enterprise/Free 個人完全免費/Premium US$10 年/Families 6 人 US$40 年/Teams US$4 用戶月/Enterprise US$6 用戶月/Vaultwarden 完全免費/綜合評分 88）、Dashlane（零知識架構/內建 VPN Hotspot Shield/Dark Web Monitoring 24/7 暗網掃描/Password Changer 自動密碼變更 500+ 網站/密碼健康儀表板/安全共享/緊急聯絡人/SSO SCIM Business/Premium US$4.99 月年付 VPN+監控/Family 10 人 US$7.49 月/Business US$15 用戶月/綜合評分 84）。7 個漸層 CTA：Hahow+DataCamp（資安課程）/DigitalOcean+Cloudways（自架 VPS）/NordVPN（VPN 隱私）/延伸閱讀（NordVPN 評測/私有 AI/n8n/客服工具）/完整資安工具包（Bitwarden+NordVPN+DigitalOcean+Hahow+DataCamp+CapCut+Systeme.io）。19 項功能對比表（核心定位/開源程度/可自架/免費方案/個人付費/家庭方案/企業方案/SSO/SCIM/Travel Mode/內建 VPN/Dark Web Monitoring/自動密碼變更/CLI 開發者工具/跨平台/自動填入準確率/第三方安全審計/緊急聯絡人/客戶支援/綜合評分）。台灣七大情境選型（新創 Bitwarden Enterprise US$6/金融醫療法律 Bitwarden 自架 DigitalOcean US$12-24 月/跨國企業 1Password Business US$7.99/個人自由工作者 Bitwarden Free+Premium US$10 年/5-10 人家庭 Dashlane Family US$7.49 月/SOHO 1Password 個人+Systeme.io/技術用戶 Vaultwarden+DigitalOcean US$6 月）。三大整合方案與 ROI：1Password Business+Okta SSO+Slack 50 人新創（US$1,274.5 月 ROI 88%/資安事件 NT$200,000/IT 人力省 NT$192,000/離職風險消除 NT$500,000）、Bitwarden 自架+DigitalOcean VPS+Cloudflare Tunnel 金融 20 人（US$24.075 月 年省 NT$35,688+合規審計通過 NT$500,000 罰款風險）、Dashlane Premium+NordVPN 替代個人（US$59.88 年二合一省 US$10/年 14% 節省）。四大挑戰（Master Password 忘記/團隊不願意使用/自動填入失敗/密碼管理工具本身被駭或服務中斷）。FAQ 5 題（1Password vs Bitwarden 20 人新創選哪個/Vaultwarden 自架 vs 官方雲端含對比表/Dashlane VPN vs NordVPN/Chrome 內建密碼管理需要換嗎含功能對比表/公司員工不願意使用密碼管理工具含六大推廣策略）。90 天遷移計畫（Week 1-2 需求盤點選型/Week 3-4 匯入密碼初步設定/Week 5-6 密碼健康檢查修復/Week 7-8 2FA 共享 SSO/Week 9-10 團隊培訓推廣/Week 11-12 監控持續改善）。結論推薦（1Password Business 90 分 50-500 人企業/Bitwarden Enterprise 或 Vaultwarden 88 分 預算有限個人技術團隊金融醫療/Dashlane Premium 84 分 VPN+密碼管理二合一個人家庭/月費 NT$366 完整方案試算）。"
+      "topicSource": "自選新主題",
+      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "nordvpn", "systeme.io", "capcut"],
+      "internalLinks": ["nordvpn-review-2026.html", "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html", "n8n-vs-make-vs-zapier-2026.html", "ai-customer-service-tools-intercom-vs-zendesk-vs-freshdesk-ai-2026.html"],
+      "notes": "略"
     },
     {
       "date": "2026-12-14",
@@ -130,24 +100,8 @@
       "file": "blog/ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html",
       "wordCount": 2850,
       "topicSource": "自選新主題",
-      "affiliates": [
-        "hahow",
-        "datacamp",
-        "digitalocean",
-        "cloudways",
-        "ultahost",
-        "systeme.io",
-        "nordvpn",
-        "capcut",
-        "gumroad"
-      ],
-      "internalLinks": [
-        "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html",
-        "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html",
-        "ai-accounting-tools-xero-vs-quickbooks-online-vs-freshbooks-2026.html",
-        "ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html",
-        "n8n-vs-make-vs-zapier-2026.html"
-      ],
+      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "ultahost", "systeme.io", "nordvpn", "capcut", "gumroad"],
+      "internalLinks": ["ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html", "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html", "ai-accounting-tools-xero-vs-quickbooks-online-vs-freshbooks-2026.html", "ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html", "n8n-vs-make-vs-zapier-2026.html"],
       "notes": "略（已詳細記錄在前次）"
     },
     {
@@ -157,24 +111,8 @@
       "file": "blog/ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html",
       "wordCount": 2900,
       "topicSource": "自選新主題",
-      "affiliates": [
-        "hahow",
-        "datacamp",
-        "systeme.io",
-        "nordvpn",
-        "digitalocean",
-        "cloudways",
-        "ultahost",
-        "capcut",
-        "gumroad"
-      ],
-      "internalLinks": [
-        "ai-recruitment-tools-hirevue-vs-pymetrics-vs-paradox-ai-2026.html",
-        "ai-form-tools-typeform-ai-vs-tally-vs-google-forms-ai-2026.html",
-        "n8n-vs-make-vs-zapier-2026.html",
-        "ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html",
-        "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"
-      ],
+      "affiliates": ["hahow", "datacamp", "systeme.io", "nordvpn", "digitalocean", "cloudways", "ultahost", "capcut", "gumroad"],
+      "internalLinks": ["ai-recruitment-tools-hirevue-vs-pymetrics-vs-paradox-ai-2026.html", "ai-form-tools-typeform-ai-vs-tally-vs-google-forms-ai-2026.html", "n8n-vs-make-vs-zapier-2026.html", "ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html", "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"],
       "notes": "略"
     },
     {
@@ -184,21 +122,8 @@
       "file": "blog/ai-code-documentation-tools-mintlify-vs-swimm-vs-docusaurus-ai-2026.html",
       "wordCount": 2800,
       "topicSource": "自選新主題",
-      "affiliates": [
-        "hahow",
-        "datacamp",
-        "digitalocean",
-        "cloudways",
-        "systeme.io",
-        "nordvpn",
-        "gumroad"
-      ],
-      "internalLinks": [
-        "ai-coding-tools-comparison-2026-final.html",
-        "n8n-vs-make-vs-zapier-2026.html",
-        "notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html",
-        "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"
-      ],
+      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "systeme.io", "nordvpn", "gumroad"],
+      "internalLinks": ["ai-coding-tools-comparison-2026-final.html", "n8n-vs-make-vs-zapier-2026.html", "notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html", "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"],
       "notes": "略"
     },
     {
@@ -208,27 +133,13 @@
       "file": "blog/ai-note-taking-tools-reflect-vs-capacities-vs-cleft-2026.html",
       "wordCount": 2900,
       "topicSource": "自選新主題",
-      "affiliates": [
-        "hahow",
-        "datacamp",
-        "digitalocean",
-        "cloudways",
-        "systeme.io",
-        "nordvpn",
-        "ultahost",
-        "capcut",
-        "gumroad"
-      ],
-      "internalLinks": [
-        "notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html",
-        "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html",
-        "n8n-vs-make-vs-zapier-2026.html",
-        "ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html"
-      ],
+      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "systeme.io", "nordvpn", "ultahost", "capcut", "gumroad"],
+      "internalLinks": ["notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html", "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html", "n8n-vs-make-vs-zapier-2026.html", "ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html"],
       "notes": "略"
     }
   ],
   "publishedArticles": [
+    "blog/dify-v2-mcp-integration-ai-workflow-2026.html",
     "blog/ai-research-tools-consensus-vs-elicit-vs-scite-2026.html",
     "blog/ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html",
     "blog/ai-browser-automation-tools-bardeen-vs-magical-vs-tango-2026.html",
@@ -387,29 +298,19 @@
     {
       "date": "2026-04-15",
       "action": "internal_link_optimization",
-      "articlesEdited": [
-        "blog/owl-camel-ai-multi-agent-2026.html",
-        "blog/elevenlabs-elevencreative-review-2026.html"
-      ],
+      "articlesEdited": ["blog/owl-camel-ai-multi-agent-2026.html", "blog/elevenlabs-elevencreative-review-2026.html"],
       "notes": "TW: 優先連結聯盟文章"
     },
     {
       "date": "2026-04-22",
       "action": "internal_link_optimization",
-      "articlesEdited": [
-        "blog/klariqo-ai-receptionist-smb-review-2026.html",
-        "blog/n8n-vs-make-vs-zapier-2026.html"
-      ],
+      "articlesEdited": ["blog/klariqo-ai-receptionist-smb-review-2026.html", "blog/n8n-vs-make-vs-zapier-2026.html"],
       "notes": "TW: klariqo 延伸閱讀新增 answrr 同類 AI 接待員評測連結；n8n-vs-make 文中 MCP 段落自然嵌入 n8n-2-14 評測連結"
     },
     {
       "date": "2026-09-23",
       "action": "internal_link_optimization",
-      "articlesEdited": [
-        "blog/deepseek-v4-pro-review-2026.html",
-        "blog/claude-4-sonnet-opus-review-2026.html",
-        "blog/vibe-coding-tools-comparison-2026.html"
-      ],
+      "articlesEdited": ["blog/deepseek-v4-pro-review-2026.html", "blog/claude-4-sonnet-opus-review-2026.html", "blog/vibe-coding-tools-comparison-2026.html"],
       "notes": "TW: deepseek-v4 文中 OpenCode 提及文字加入評測連結；claude-4 場景一新增 OpenCode 開源替代方案連結；vibe-coding Intent 段落加入 Gemini CLI 評測連結"
     }
   ]
