@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-27T02:00:00.000000Z",
+  "lastUpdated": "2026-12-29T02:00:00.000000Z",
   "status": "active",
   "agentLog": [
+    {
+      "date": "2026-12-29",
+      "action": "publish_article",
+      "title": "AI 知識摘要工具推薦 2026：Google NotebookLM vs Claude Projects vs ChatGPT Projects — 台灣學生、研究員與知識工作者完整比較",
+      "file": "blog/ai-knowledge-summarization-tools-notebooklm-vs-claude-projects-vs-chatgpt-projects-2026.html",
+      "wordCount": 2500,
+      "topicSource": "自選新主題 — NotebookLM/Claude Projects/ChatGPT Projects 為台灣學生與知識工作者高搜尋量主題，站內尚無三位一體比較文章，與已發學術研究（Consensus/Elicit/Scite）、筆記整理（Reflect/Capacities/Cleft）、私有 RAG 系列互補",
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "cloudways",
+        "systeme.io",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "ai-research-tools-consensus-vs-elicit-vs-scite-2026.html",
+        "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html",
+        "ai-note-taking-tools-reflect-vs-capacities-vs-cleft-2026.html",
+        "notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html",
+        "chatgpt-vs-claude-vs-gemini-2026-complete-comparison.html"
+      ],
+      "notes": "三大 AI 知識摘要工具完整比較：NotebookLM（免費 50 來源/Notebook、精準引用段落、YouTube 連結分析、Audio Overview、Mind Map）、Claude Projects（200K context、自訂系統提示、長文件理解、繁中品質最佳）、ChatGPT Projects（Code Interpreter 分析 Excel、DALL-E 圖像生成、多模態）。完整 11 項功能對比表、六種情境選型指南（論文文獻/公司 SOP/Excel 分析/YouTube 筆記/合約審查/品牌內容）、定價比較表（NotebookLM 免費 vs Google One US$19.99 vs Claude Pro US$20 vs ChatGPT Plus US$20）、選型決策清單、FAQ 5 題。5 個漸層 CTA（Hahow/DataCamp/DigitalOcean+Cloudways/Systeme.io/Gumroad Claude Code Pack）。5 篇延伸閱讀。未使用虛構客戶或未驗證成效數字；明確標註 AI 摘要不能取代人工查證與律師專業意見。"
+    },
     {
       "date": "2026-12-27",
       "action": "publish_article",
@@ -9,7 +33,14 @@
       "file": "blog/ai-tools-trends-2027-taiwan-forecast.html",
       "wordCount": 2600,
       "topicSource": "自選新主題 — 年末趨勢盤點，2027 AI 工具展望，高 SEO 搜尋量時機，可大量交叉連結現有 100+ 篇評測文章",
-      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "systeme.io", "gumroad"],
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "cloudways",
+        "systeme.io",
+        "gumroad"
+      ],
       "internalLinks": [
         "ai-agents-2026.html",
         "vibe-coding-tools-comparison-2026.html",
@@ -74,8 +105,22 @@
       "file": "blog/ai-speech-to-text-tools-whisper-vs-rev-vs-otter-2026.html",
       "wordCount": 2800,
       "topicSource": "自選新主題",
-      "affiliates": ["digitalocean", "hahow", "datacamp", "nordvpn", "capcut", "systeme.io", "gumroad"],
-      "internalLinks": ["ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html", "ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html", "n8n-vs-make-vs-zapier-2026.html", "ai-podcast-tools-descript-vs-adobe-podcast-vs-podcastle-2026.html", "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"],
+      "affiliates": [
+        "digitalocean",
+        "hahow",
+        "datacamp",
+        "nordvpn",
+        "capcut",
+        "systeme.io",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html",
+        "ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html",
+        "n8n-vs-make-vs-zapier-2026.html",
+        "ai-podcast-tools-descript-vs-adobe-podcast-vs-podcastle-2026.html",
+        "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"
+      ],
       "notes": "略"
     },
     {
@@ -85,8 +130,23 @@
       "file": "blog/ai-video-subtitle-translation-tools-descript-vs-happy-scribe-vs-kapwing-2026.html",
       "wordCount": 2900,
       "topicSource": "自選新主題",
-      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "systeme.io", "nordvpn", "capcut", "gumroad"],
-      "internalLinks": ["ai-video-editing-tools-capcut-vs-runway-vs-premiere-ai-2026.html", "ai-video-translation-dubbing-tools-heygen-vs-rask-vs-captions-2026.html", "ai-video-marketing-tools-vidyard-vs-loom-vs-wistia-2026.html", "ai-screen-recording-tools-loom-vs-screenpal-vs-tango-2026.html", "n8n-vs-make-vs-zapier-2026.html"],
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "cloudways",
+        "systeme.io",
+        "nordvpn",
+        "capcut",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "ai-video-editing-tools-capcut-vs-runway-vs-premiere-ai-2026.html",
+        "ai-video-translation-dubbing-tools-heygen-vs-rask-vs-captions-2026.html",
+        "ai-video-marketing-tools-vidyard-vs-loom-vs-wistia-2026.html",
+        "ai-screen-recording-tools-loom-vs-screenpal-vs-tango-2026.html",
+        "n8n-vs-make-vs-zapier-2026.html"
+      ],
       "notes": "略"
     },
     {
@@ -96,8 +156,20 @@
       "file": "blog/ai-browser-automation-tools-bardeen-vs-magical-vs-tango-2026.html",
       "wordCount": 2800,
       "topicSource": "自選新主題",
-      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "gumroad"],
-      "internalLinks": ["n8n-vs-make-vs-zapier-2026.html", "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html", "ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html", "ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html", "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"],
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "cloudways",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "n8n-vs-make-vs-zapier-2026.html",
+        "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html",
+        "ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html",
+        "ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html",
+        "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"
+      ],
       "notes": "略"
     },
     {
@@ -107,8 +179,21 @@
       "file": "blog/ai-password-manager-tools-1password-vs-bitwarden-vs-dashlane-2026.html",
       "wordCount": 2850,
       "topicSource": "自選新主題",
-      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "nordvpn", "systeme.io", "capcut"],
-      "internalLinks": ["nordvpn-review-2026.html", "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html", "n8n-vs-make-vs-zapier-2026.html", "ai-customer-service-tools-intercom-vs-zendesk-vs-freshdesk-ai-2026.html"],
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "cloudways",
+        "nordvpn",
+        "systeme.io",
+        "capcut"
+      ],
+      "internalLinks": [
+        "nordvpn-review-2026.html",
+        "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html",
+        "n8n-vs-make-vs-zapier-2026.html",
+        "ai-customer-service-tools-intercom-vs-zendesk-vs-freshdesk-ai-2026.html"
+      ],
       "notes": "略"
     },
     {
@@ -118,8 +203,24 @@
       "file": "blog/ai-time-tracking-tools-toggl-vs-clockify-vs-harvest-2026.html",
       "wordCount": 2850,
       "topicSource": "自選新主題",
-      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "ultahost", "systeme.io", "nordvpn", "capcut", "gumroad"],
-      "internalLinks": ["ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html", "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html", "ai-accounting-tools-xero-vs-quickbooks-online-vs-freshbooks-2026.html", "ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html", "n8n-vs-make-vs-zapier-2026.html"],
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "cloudways",
+        "ultahost",
+        "systeme.io",
+        "nordvpn",
+        "capcut",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html",
+        "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html",
+        "ai-accounting-tools-xero-vs-quickbooks-online-vs-freshbooks-2026.html",
+        "ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html",
+        "n8n-vs-make-vs-zapier-2026.html"
+      ],
       "notes": "略（已詳細記錄在前次）"
     },
     {
@@ -129,8 +230,24 @@
       "file": "blog/ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html",
       "wordCount": 2900,
       "topicSource": "自選新主題",
-      "affiliates": ["hahow", "datacamp", "systeme.io", "nordvpn", "digitalocean", "cloudways", "ultahost", "capcut", "gumroad"],
-      "internalLinks": ["ai-recruitment-tools-hirevue-vs-pymetrics-vs-paradox-ai-2026.html", "ai-form-tools-typeform-ai-vs-tally-vs-google-forms-ai-2026.html", "n8n-vs-make-vs-zapier-2026.html", "ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html", "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"],
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "systeme.io",
+        "nordvpn",
+        "digitalocean",
+        "cloudways",
+        "ultahost",
+        "capcut",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "ai-recruitment-tools-hirevue-vs-pymetrics-vs-paradox-ai-2026.html",
+        "ai-form-tools-typeform-ai-vs-tally-vs-google-forms-ai-2026.html",
+        "n8n-vs-make-vs-zapier-2026.html",
+        "ai-crm-tools-hubspot-vs-salesforce-vs-pipedrive-2026.html",
+        "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html"
+      ],
       "notes": "略"
     },
     {
@@ -140,8 +257,21 @@
       "file": "blog/ai-code-documentation-tools-mintlify-vs-swimm-vs-docusaurus-ai-2026.html",
       "wordCount": 2800,
       "topicSource": "自選新主題",
-      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "systeme.io", "nordvpn", "gumroad"],
-      "internalLinks": ["ai-coding-tools-comparison-2026-final.html", "n8n-vs-make-vs-zapier-2026.html", "notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html", "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"],
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "cloudways",
+        "systeme.io",
+        "nordvpn",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "ai-coding-tools-comparison-2026-final.html",
+        "n8n-vs-make-vs-zapier-2026.html",
+        "notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html",
+        "ai-project-management-tools-asana-vs-monday-vs-clickup-2026.html"
+      ],
       "notes": "略"
     },
     {
@@ -151,12 +281,28 @@
       "file": "blog/ai-note-taking-tools-reflect-vs-capacities-vs-cleft-2026.html",
       "wordCount": 2900,
       "topicSource": "自選新主題",
-      "affiliates": ["hahow", "datacamp", "digitalocean", "cloudways", "systeme.io", "nordvpn", "ultahost", "capcut", "gumroad"],
-      "internalLinks": ["notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html", "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html", "n8n-vs-make-vs-zapier-2026.html", "ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html"],
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "cloudways",
+        "systeme.io",
+        "nordvpn",
+        "ultahost",
+        "capcut",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "notion-ai-vs-obsidian-vs-logseq-knowledge-base-2026.html",
+        "ai-task-management-tools-todoist-vs-ticktick-vs-motion-2026.html",
+        "n8n-vs-make-vs-zapier-2026.html",
+        "ai-meeting-intelligence-tools-tldv-vs-avoma-vs-grain-2026.html"
+      ],
       "notes": "略"
     }
   ],
   "publishedArticles": [
+    "blog/ai-knowledge-summarization-tools-notebooklm-vs-claude-projects-vs-chatgpt-projects-2026.html",
     "blog/ai-tools-trends-2027-taiwan-forecast.html",
     "blog/dify-v2-mcp-integration-ai-workflow-2026.html",
     "blog/ai-research-tools-consensus-vs-elicit-vs-scite-2026.html",
@@ -317,19 +463,29 @@
     {
       "date": "2026-04-15",
       "action": "internal_link_optimization",
-      "articlesEdited": ["blog/owl-camel-ai-multi-agent-2026.html", "blog/elevenlabs-elevencreative-review-2026.html"],
+      "articlesEdited": [
+        "blog/owl-camel-ai-multi-agent-2026.html",
+        "blog/elevenlabs-elevencreative-review-2026.html"
+      ],
       "notes": "TW: 優先連結聯盟文章"
     },
     {
       "date": "2026-04-22",
       "action": "internal_link_optimization",
-      "articlesEdited": ["blog/klariqo-ai-receptionist-smb-review-2026.html", "blog/n8n-vs-make-vs-zapier-2026.html"],
+      "articlesEdited": [
+        "blog/klariqo-ai-receptionist-smb-review-2026.html",
+        "blog/n8n-vs-make-vs-zapier-2026.html"
+      ],
       "notes": "TW: klariqo 延伸閱讀新增 answrr 同類 AI 接待員評測連結；n8n-vs-make 文中 MCP 段落自然嵌入 n8n-2-14 評測連結"
     },
     {
       "date": "2026-09-23",
       "action": "internal_link_optimization",
-      "articlesEdited": ["blog/deepseek-v4-pro-review-2026.html", "blog/claude-4-sonnet-opus-review-2026.html", "blog/vibe-coding-tools-comparison-2026.html"],
+      "articlesEdited": [
+        "blog/deepseek-v4-pro-review-2026.html",
+        "blog/claude-4-sonnet-opus-review-2026.html",
+        "blog/vibe-coding-tools-comparison-2026.html"
+      ],
       "notes": "TW: deepseek-v4 文中 OpenCode 提及文字加入評測連結；claude-4 場景一新增 OpenCode 開源替代方案連結；vibe-coding Intent 段落加入 Gemini CLI 評測連結"
     }
   ]
