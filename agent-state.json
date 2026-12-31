@@ -1,7 +1,33 @@
 {
-  "lastUpdated": "2026-12-30T02:00:00.000000Z",
+  "lastUpdated": "2026-12-31T02:00:00.000000Z",
   "status": "active",
   "agentLog": [
+    {
+      "date": "2026-12-31",
+      "action": "publish_article",
+      "title": "AI PDF 對話工具推薦 2026：ChatPDF vs AskYourPDF vs PDF.ai — 台灣學生、上班族與法務合約閱讀完整比較",
+      "file": "blog/ai-pdf-chat-tools-chatpdf-vs-askyourpdf-vs-pdf-ai-2026.html",
+      "wordCount": 3000,
+      "topicSource": "自選新主題 — 「AI PDF 對話 / ChatPDF 替代」為台灣學生、上班族與法務高搜尋量主題，站內 180 篇尚無三工具比較（僅 OCR 文件辨識與知識摘要兩篇相鄰），與已發 AI 知識摘要、AI OCR、AI 文件自動化、私有 RAG、AI 法律工具系列互補",
+      "affiliates": [
+        "hahow",
+        "datacamp",
+        "digitalocean",
+        "cloudways",
+        "systeme.io",
+        "gumroad"
+      ],
+      "internalLinks": [
+        "ai-knowledge-summarization-tools-notebooklm-vs-claude-projects-vs-chatgpt-projects-2026.html",
+        "ai-ocr-document-tools-google-document-ai-vs-adobe-acrobat-ai-vs-abbyy-finereader-2026.html",
+        "ai-document-automation-tools-docugami-vs-process-ai-vs-raven-tools-2026.html",
+        "ai-legal-tools-harvey-ai-vs-clio-vs-contractpodai-2026.html",
+        "private-ai-rag-tools-flowise-vs-anythingllm-vs-dify-2026.html",
+        "chatgpt-vs-claude-vs-gemini-2026-complete-comparison.html",
+        "ai-research-tools-consensus-vs-elicit-vs-scite-2026.html"
+      ],
+      "notes": "三大 AI PDF 對話工具比較：ChatPDF（免註冊試用、每天 2 份免費/每份約 120 頁/約 50 提問、逐頁引用、側欄並排、摘要與翻譯、多檔對話、支援 PDF/Word/PPT/MD/TXT；Plus 不限文件與提問、單檔約 2,000 頁、50 PDF/資料夾，價格依官方結帳頁從年繳 US$6.42 到月繳 US$15.99 不等）、AskYourPDF（免費每天 1 份/100 頁/15MB/50 問、AI Agent 3 次訪客對話；Premium US$11.99 月年繳=每天 50 份/2,500 頁/1,200 問/多文件 Knowledge Base/OCR/多模型；Pro US$14.99 月年繳=150 份/6,000 頁/100,000 問/AI Agent 10,000 訪客對話；Enterprise 詢價）、PDF.ai（Hobby 免費每月 1 上傳/100 問/10MB/OCR 2 頁；Pro US$17 月繳或 US$10 年繳=100 上傳/1,000 問/50MB/OCR 10 頁；Ultimate US$27 月繳或 US$20 年繳=不限上傳與提問/Capture & Ask/OCR 50 頁；Enterprise 約 US$30/使用者/月；API 免費 200 credits、付費約 US$49/月起）。完整 12 項功能對比表、六大情境選型（研究生論文/上班族規章/法務合約/掃描檔/企業客服/開發者 API）、定價比較表、三大整合實戰方案、四個限制與 FAQ 5 題。6 個漸層 CTA（Hahow/DataCamp/DigitalOcean+Cloudways/Systeme.io/Gumroad Claude Code Pack）。7 篇延伸閱讀連結。未使用虛構客戶或未驗證成效數字；明確提醒 AI 引用頁碼仍需人工回原文核對、掃描檔需 OCR、雲端 SaaS 有隱私考量、方案價格以官方頁面為準。"
+    },
     {
       "date": "2026-12-30",
       "action": "publish_article",
@@ -326,6 +352,7 @@
     }
   ],
   "publishedArticles": [
+    "blog/ai-pdf-chat-tools-chatpdf-vs-askyourpdf-vs-pdf-ai-2026.html",
     "blog/ai-ecommerce-product-photo-tools-pebblely-vs-booth-ai-vs-claid-ai-2026.html",
     "blog/ai-knowledge-summarization-tools-notebooklm-vs-claude-projects-vs-chatgpt-projects-2026.html",
     "blog/ai-tools-trends-2027-taiwan-forecast.html",
